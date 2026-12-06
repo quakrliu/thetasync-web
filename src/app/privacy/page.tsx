@@ -116,8 +116,8 @@ function PrivacyContent() {
                 <li>
                   <strong className="text-white/90">Google Gemini API</strong>
                   {isZh
-                    ? '：用於 AI 教練對話、對話總結、每日肯定語、個人化冥想與信念分析。使用這些功能時，您的對話內容，以及產生個人化內容所需的信念與肯定語紀錄，會傳送至 Google 的伺服器處理。請參閱 Google 的隱私政策了解詳情。'
-                    : ': Powers the AI coach conversation, session summaries, daily affirmations, personalized meditations, and belief insights. When you use these features, your conversation content, and the belief and affirmation records needed to personalize the result, are sent to Google servers for processing. Please refer to Google\'s Privacy Policy for details.'}
+                    ? '：用於 AI 教練對話、對話總結、每日肯定語、個人化冥想與信念分析。使用這些功能時，您的對話內容，以及產生個人化內容所需的信念與肯定語紀錄，會傳送至 Google 的伺服器處理。在傳送任何內容給 Google 之前，App 會先說明並徵求您的同意；您可以隨時在 App 的「設定」關閉 AI 功能，關閉後不會再傳送內容給 Google。請參閱 Google 的隱私政策了解詳情。'
+                    : ': Powers the AI coach conversation, session summaries, daily affirmations, personalized meditations, and belief insights. When you use these features, your conversation content, and the belief and affirmation records needed to personalize the result, are sent to Google servers for processing. Before anything is sent to Google, the app explains this and asks for your consent; you can turn AI features off at any time in the app\'s Settings, after which nothing more is sent to Google. Please refer to Google\'s Privacy Policy for details.'}
                 </li>
                 <li>
                   <strong className="text-white/90">{isZh ? 'Google Gemini 語音合成' : 'Google Gemini speech generation'}</strong>
@@ -132,10 +132,10 @@ function PrivacyContent() {
                     : ': What you say is turned into text by the speech recognition service built into your phone (usually provided by Google on Android and by Apple on iOS), which may send your voice to that provider for processing. The app does not save your recordings and does not send them to us.'}
                 </li>
                 <li>
-                  <strong className="text-white/90">Adapty</strong>
+                  <strong className="text-white/90">RevenueCat</strong>
                   {isZh
-                    ? '：用於管理應用程式內訂閱。Adapty 會建立一組匿名的使用者識別碼，並處理您的訂閱狀態和交易資訊（透過 Apple App Store / Google Play 處理），但不會收到您的信念、對話等應用程式內容。請參閱 Adapty 的隱私政策了解詳情。'
-                    : ': Used to manage in-app subscriptions. Adapty creates an anonymous user identifier and processes your subscription status and transaction information (handled through Apple App Store / Google Play), but does not receive your beliefs, conversations, or other app content. Please refer to the Adapty Privacy Policy for details.'}
+                    ? '：用於管理應用程式內訂閱。RevenueCat 會建立一組匿名的使用者識別碼，並處理您的訂閱狀態和交易資訊（透過 Apple App Store 處理），但不會收到您的信念、對話等應用程式內容。請參閱 RevenueCat 的隱私政策了解詳情。'
+                    : ': Used to manage in-app subscriptions. RevenueCat creates an anonymous user identifier and processes your subscription status and transaction information (handled through the Apple App Store), but does not receive your beliefs, conversations, or other app content. Please refer to the RevenueCat Privacy Policy for details.'}
                 </li>
               </ul>
               <p className="mt-3">
