@@ -178,7 +178,7 @@ export const translations = {
     'hero.title': '轉化你的信念',
     'hero.titleHighlight': '轉化你的人生',
     'hero.subtitle':
-      'ThetaSync 引導你進行深層的信念轉化——從 AI 信念探索到源頭冥想——全部整合在一個精美的 App 中。',
+      '希塔之引引導你進行深層的信念轉化——從 AI 信念探索到源頭冥想——全部整合在一個精美的 App 中。',
     'hero.cta': '加入等候名單',
     'hero.ctaSecondary': '了解更多',
     'hero.comingSoon': '即將登陸 iOS 和 Android',
@@ -263,7 +263,7 @@ export const translations = {
     // Testimonials
     'testimonials.badge': '使用者故事',
     'testimonials.title': '轉化旅程',
-    'testimonials.subtitle': '聽聽透過 ThetaSync 轉化生命的練習者們怎麼說。',
+    'testimonials.subtitle': '聽聽透過希塔之引轉化生命的練習者們怎麼說。',
 
     'testimonials.1.text':
       'AI 信念教練幫助我發現了一個從童年就一直攜帶的根源信念。引導我進行釋放和重塑的過程，感受非常強大。',
@@ -285,13 +285,13 @@ export const translations = {
     'faq.title': '常見',
     'faq.titleHighlight': '問答',
 
-    'faq.1.q': '什麼是 ThetaSync？',
+    'faq.1.q': '什麼是希塔之引？',
     'faq.1.a':
-      'ThetaSync 是一款冥想與信念工作 App，運用 Theta 腦波技術連結源頭——純粹無條件之愛的最高維度。透過這個連結，練習者可以在四個意識層——意識層、傳承層、集體層、本質層——辨識並轉化限制性信念。',
+      '希塔之引是一款冥想與信念工作 App，運用 Theta 腦波技術連結源頭——純粹無條件之愛的最高維度。透過這個連結，練習者可以在四個意識層——意識層、傳承層、集體層、本質層——辨識並轉化限制性信念。',
 
     'faq.2.q': '我需要有信念工作的經驗嗎？',
     'faq.2.a':
-      '完全不需要！ThetaSync 同時為初學者和有經驗的練習者設計。引導冥想會帶你完成每一個步驟，AI 教練也會根據你的經驗程度調整。',
+      '完全不需要！希塔之引同時為初學者和有經驗的練習者設計。引導冥想會帶你完成每一個步驟，AI 教練也會根據你的經驗程度調整。',
 
     'faq.3.q': 'AI 信念教練如何運作？',
     'faq.3.a':
@@ -303,13 +303,13 @@ export const translations = {
 
     'faq.5.q': 'App 什麼時候上架？',
     'faq.5.a':
-      'ThetaSync 目前正在開發中，將很快在 iOS 和 Android 上架。加入等候名單，我們上架時第一時間通知你，並獲得搶先體驗。',
+      '希塔之引目前正在開發中，將很快在 iOS 和 Android 上架。加入等候名單，我們上架時第一時間通知你，並獲得搶先體驗。',
 
     // CTA
     'cta.title': '開始你的',
     'cta.titleHighlight': '內在旅程',
     'cta.subtitle':
-      '加入眾多正在轉化信念、連結源頭的練習者行列。搶先體驗 ThetaSync。',
+      '加入眾多正在轉化信念、連結源頭的練習者行列。搶先體驗希塔之引。',
     'cta.button': '加入等候名單',
     'cta.email': '輸入你的 Email',
     'cta.privacy': '我們尊重你的隱私，隨時可以取消訂閱。',
@@ -323,9 +323,9 @@ export const translations = {
     'footer.terms': '服務條款',
     'footer.support': '客服支援',
     'footer.supportEmail': 'thetasync@quakr.dev',
-    'footer.copyright': '© 2025 ThetaSync。保留所有權利。',
+    'footer.copyright': '© 2025 希塔之引。保留所有權利。',
     'footer.disclaimer':
-      '免責聲明：ThetaSync 是一款冥想與個人成長工具，不提供醫療、心理或治療建議，亦不能替代專業醫療服務。如有情緒困擾，請尋求合格專業人士的協助。',
+      '免責聲明：希塔之引是一款冥想與個人成長工具，不提供醫療、心理或治療建議，亦不能替代專業醫療服務。如有情緒困擾，請尋求合格專業人士的協助。',
   },
 } as const;
 

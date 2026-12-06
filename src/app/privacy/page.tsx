@@ -28,7 +28,7 @@ function PrivacyContent() {
               </h2>
               <p>
                 {isZh
-                  ? 'ThetaSync（「希塔之引」）重視您的隱私。本隱私政策說明我們在您使用本應用程式時，如何收集、使用和保護您的資訊。'
+                  ? '希塔之引重視您的隱私。本隱私政策說明我們在您使用本應用程式時，如何收集、使用和保護您的資訊。'
                   : 'ThetaSync ("we", "our", or "us") respects your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our application.'}
               </p>
             </section>
@@ -41,7 +41,7 @@ function PrivacyContent() {
               </h2>
               <p>
                 {isZh
-                  ? 'ThetaSync（希塔之引）是一款獨立開發的冥想與個人成長工具。本應用程式與任何療癒體系、培訓機構或官方療癒組織均無隸屬、認證或背書關係。應用程式中提及的冥想技巧與信念探索方法僅供個人成長參考之用。'
+                  ? '希塔之引是一款獨立開發的冥想與個人成長工具。本應用程式與任何療癒體系、培訓機構或官方療癒組織均無隸屬、認證或背書關係。應用程式中提及的冥想技巧與信念探索方法僅供個人成長參考之用。'
                   : 'ThetaSync is an independently developed meditation and personal growth tool. This application is not affiliated with, endorsed by, or certified by any healing system, training institute, or official healing organization. Meditation techniques and belief exploration methods referenced in the app are provided for personal growth purposes only.'}
               </p>
             </section>
@@ -53,7 +53,7 @@ function PrivacyContent() {
               </h2>
               <p className="mb-3">
                 {isZh
-                  ? 'ThetaSync 的設計以隱私為優先。我們收集的資料極少：'
+                  ? '希塔之引的設計以隱私為優先。我們收集的資料極少：'
                   : 'ThetaSync is designed with privacy first. We collect minimal data:'}
               </p>
               <ul className="list-disc list-inside space-y-2 ml-2">
@@ -91,7 +91,7 @@ function PrivacyContent() {
               </h2>
               <p className="mb-3">
                 {isZh
-                  ? '為提供 AI 功能，ThetaSync 會與以下第三方服務互動。使用這些功能時，相關資料會傳送至這些服務進行處理：'
+                  ? '為提供 AI 功能，希塔之引會與以下第三方服務互動。使用這些功能時，相關資料會傳送至這些服務進行處理：'
                   : 'To provide AI-powered features, ThetaSync interacts with the following third-party services. When using these features, relevant data is sent to these services for processing:'}
               </p>
               <ul className="list-disc list-inside space-y-2 ml-2">
@@ -134,7 +134,7 @@ function PrivacyContent() {
               </h2>
               <p>
                 {isZh
-                  ? 'ThetaSync 行動應用程式不使用 Cookies 或追蹤技術。本行銷網站可能使用基本的分析工具來了解流量，但不會追蹤個別使用者的個人資訊。'
+                  ? '希塔之引行動應用程式不使用 Cookies 或追蹤技術。本行銷網站可能使用基本的分析工具來了解流量，但不會追蹤個別使用者的個人資訊。'
                   : 'The ThetaSync mobile app does not use cookies or tracking technologies. This marketing website may use basic analytics to understand traffic patterns, but does not track individual users\' personal information.'}
               </p>
             </section>
@@ -158,7 +158,7 @@ function PrivacyContent() {
               </h2>
               <p>
                 {isZh
-                  ? 'ThetaSync 不是為 13 歲以下的兒童設計的，我們也不會有意收集兒童的個人資訊。'
+                  ? '希塔之引不是為 13 歲以下的兒童設計的，我們也不會有意收集兒童的個人資訊。'
                   : 'ThetaSync is not designed for children under 13, and we do not knowingly collect personal information from children.'}
               </p>
             </section>
