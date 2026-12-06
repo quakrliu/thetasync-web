@@ -10,6 +10,7 @@ export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const navItems: { key: string; href: string }[] = [
+    { key: 'nav.flow', href: '#flow' },
     { key: 'nav.features', href: '#features' },
     { key: 'nav.meditation', href: '#meditation' },
     { key: 'nav.faq', href: '#faq' },
@@ -17,7 +18,7 @@ export default function Header() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 backdrop-blur-xl bg-[#0A1114]/80 border-b border-white/10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-6">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <a href="#" className="flex items-center gap-2">
@@ -60,7 +61,7 @@ export default function Header() {
             {/* CTA */}
             <a
               href="#cta"
-              className="hidden sm:inline-flex px-4 py-2 rounded-full bg-gradient-to-r from-[#E3B169] to-[#F0CB8E] text-[#1B1409] text-sm font-semibold hover:shadow-lg hover:shadow-[#E3B169]/25 transition-all"
+              className="hidden sm:inline-flex px-4 py-2 rounded-full bg-[#E3B169] hover:bg-[#ECC386] active:scale-[0.98] text-[#1B1409] text-sm font-semibold hover:shadow-lg hover:shadow-[#E3B169]/25 transition-all"
             >
               {t('nav.download')}
             </a>
@@ -79,7 +80,7 @@ export default function Header() {
       {/* Mobile Nav */}
       {mobileOpen && (
         <div className="md:hidden border-t border-white/10 bg-[#0A1114]/95 backdrop-blur-xl">
-          <div className="px-4 py-4 space-y-3">
+          <div className="px-6 py-4 space-y-3">
             {navItems.map((item) => (
               <a
                 key={item.href}
@@ -93,7 +94,7 @@ export default function Header() {
             <a
               href="#cta"
               onClick={() => setMobileOpen(false)}
-              className="block mt-3 text-center px-4 py-2 rounded-full bg-gradient-to-r from-[#E3B169] to-[#F0CB8E] text-[#1B1409] font-semibold"
+              className="block mt-3 text-center px-4 py-2 rounded-full bg-[#E3B169] hover:bg-[#ECC386] active:scale-[0.98] text-[#1B1409] font-semibold"
             >
               {t('nav.download')}
             </a>

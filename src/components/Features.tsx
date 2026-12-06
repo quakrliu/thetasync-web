@@ -1,97 +1,143 @@
 'use client';
 
+import Image from 'next/image';
 import { useI18n } from '@/i18n/context';
 import { motion } from 'framer-motion';
-import { Brain, Orbit, Download, Database, Hand, RotateCcw } from 'lucide-react';
+import { Brain, Orbit, Download, Database, Hand, RotateCcw, Languages, Mic } from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
 
-const featureData = [
-  { key: 'digging', icon: Brain, color: '#E3B169' },
-  { key: 'meditation', icon: Orbit, color: '#6FBFAD' },
-  { key: 'download', icon: Download, color: '#E3B169' },
-  { key: 'beliefs', icon: Database, color: '#6FBFAD' },
-  { key: 'muscle', icon: Hand, color: '#E3B169' },
-  { key: 'ritual', icon: RotateCcw, color: '#6FBFAD' },
+type FeatureKey = 'digging' | 'meditation' | 'download' | 'beliefs' | 'muscle' | 'ritual' | 'bilingual';
+
+interface Cell {
+  key: FeatureKey;
+  icon: LucideIcon;
+  color: string;
+  /** Grid placement (3 columns on desktop). */
+  span: string;
+}
+
+// Bento layout: the voice coach is the biggest cell.
+const cells: Cell[] = [
+  { key: 'digging', icon: Brain, color: '#E3B169', span: 'md:col-span-2 lg:row-span-2' },
+  { key: 'meditation', icon: Orbit, color: '#6FBFAD', span: '' },
+  { key: 'download', icon: Download, color: '#E3B169', span: '' },
+  { key: 'beliefs', icon: Database, color: '#6FBFAD', span: '' },
+  { key: 'muscle', icon: Hand, color: '#A898E0', span: '' },
+  { key: 'ritual', icon: RotateCcw, color: '#E3B169', span: 'md:col-span-2 lg:col-span-1' },
+  { key: 'bilingual', icon: Languages, color: '#6FBFAD', span: 'md:col-span-2 lg:col-span-3 lg:flex-row lg:items-center lg:justify-between' },
 ];
 
+// The coach's glowing orb, drawn in CSS to echo the app's coach screen.
+function CoachOrb({ label }: { label: string }) {
+  return (
+    <div className="relative mt-10 flex flex-col items-center lg:my-auto">
+      <div aria-hidden className="relative flex h-56 w-56 items-center justify-center lg:h-64 lg:w-64">
+        <div className="absolute inset-0 animate-pulse rounded-full bg-[#6FBFAD]/20 blur-3xl" />
+        <div
+          className="h-36 w-36 rounded-full lg:h-44 lg:w-44"
+          style={{
+            background: 'radial-gradient(circle at 35% 30%, #D8F4EC 0%, #9AD8C9 22%, #5FAE9D 55%, #24504A 100%)',
+            boxShadow: '0 0 90px rgba(111, 191, 173, 0.45)',
+          }}
+        />
+      </div>
+      <p className="mt-4 inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-1.5 text-sm text-white/70">
+        <Mic className="h-4 w-4 text-[#E3B169]" />
+        {label}
+      </p>
+    </div>
+  );
+}
+
 export default function Features() {
-  const { t } = useI18n();
+  const { locale, t } = useI18n();
+  const lang = locale === 'zh-TW' ? 'zh' : 'en';
 
   return (
-    <section id="features" className="relative py-24 sm:py-32">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section header */}
-        <div className="text-center mb-16">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="inline-flex items-center px-4 py-2 rounded-full border border-[#6FBFAD]/30 bg-[#6FBFAD]/10 text-[#6FBFAD] text-sm mb-6"
-          >
-            {t('features.badge')}
-          </motion.div>
-
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.1 }}
-            className="text-3xl sm:text-4xl md:text-5xl font-bold text-white"
-          >
-            {t('features.title')}{' '}
-            <span className="bg-gradient-to-r from-[#E3B169] to-[#F0CB8E] bg-clip-text text-transparent">
-              {t('features.titleHighlight')}
-            </span>
-          </motion.h2>
-
+    <section id="features" className="relative scroll-mt-20 py-24 sm:py-32">
+      <div className="mx-auto max-w-6xl px-6">
+        {/* Section header: title left, intro right */}
+        <div className="grid grid-cols-1 items-end gap-6 lg:grid-cols-[1.4fr_1fr] lg:gap-16">
+          <div>
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="text-sm font-medium tracking-wide text-[#6FBFAD]"
+            >
+              {t('features.badge')}
+            </motion.p>
+            <motion.h2
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.1 }}
+              className="mt-4 text-balance text-3xl font-bold leading-tight text-white sm:text-4xl md:text-5xl"
+            >
+              {t('features.title')} <span className="text-[#E3B169]">{t('features.titleHighlight')}</span>
+            </motion.h2>
+          </div>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
-            className="mt-4 text-lg text-white/50 max-w-2xl mx-auto"
+            className="max-w-lg text-pretty text-lg leading-relaxed text-white/55"
           >
             {t('features.subtitle')}
           </motion.p>
         </div>
 
-        {/* Feature grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {featureData.map((feature, i) => {
-            const Icon = feature.icon;
+        {/* Bento grid */}
+        <div className="mt-14 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {cells.map((cell, i) => {
+            const Icon = cell.icon;
             return (
               <motion.div
-                key={feature.key}
+                key={cell.key}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
-                className="group relative rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-sm p-6 hover:border-white/20 hover:bg-white/[0.06] transition-all duration-300"
+                transition={{ delay: i * 0.08 }}
+                className={`group relative flex flex-col overflow-hidden rounded-3xl border border-white/[0.08] bg-white/[0.03] p-7 transition-colors duration-300 hover:border-white/15 hover:bg-white/[0.05] ${cell.span}`}
               >
-                {/* Glow effect on hover */}
+                {/* Soft light from the top on hover */}
                 <div
-                  className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-                  style={{
-                    background: `radial-gradient(circle at 50% 0%, ${feature.color}10 0%, transparent 70%)`,
-                  }}
+                  className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                  style={{ background: `radial-gradient(circle at 30% 0%, ${cell.color}14 0%, transparent 60%)` }}
                 />
 
                 <div className="relative">
-                  {/* Icon */}
                   <div
-                    className="w-12 h-12 rounded-xl flex items-center justify-center mb-4"
-                    style={{ backgroundColor: `${feature.color}15` }}
+                    className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl"
+                    style={{ backgroundColor: `${cell.color}1f` }}
                   >
-                    <Icon className="w-6 h-6" style={{ color: feature.color }} />
+                    <Icon className="h-5 w-5" style={{ color: cell.color }} />
                   </div>
-
-                  {/* Content */}
-                  <h3 className="text-xl font-semibold text-white mb-2">
-                    {t(`features.${feature.key}.title` as any)}
-                  </h3>
-                  <p className="text-white/50 text-sm leading-relaxed">
-                    {t(`features.${feature.key}.desc` as any)}
-                  </p>
+                  <h3 className="text-xl font-semibold text-white">{t(`features.${cell.key}.title`)}</h3>
+                  <p className="mt-2 max-w-md leading-relaxed text-white/55">{t(`features.${cell.key}.desc`)}</p>
                 </div>
+
+                {cell.key === 'digging' && <CoachOrb label={t('features.digging.voice')} />}
+
+                {cell.key === 'bilingual' && (
+                  <p aria-hidden className="relative mt-6 text-3xl font-semibold text-white/15 lg:mt-0 lg:text-4xl">
+                    中文 · English
+                  </p>
+                )}
+
+                {cell.key === 'download' && (
+                  <div className="relative -mx-2 mt-6 overflow-hidden rounded-2xl border border-white/10">
+                    <Image
+                      src={`/screens/${lang}-affirmation.webp`}
+                      alt={t('features.affirmationShotAlt')}
+                      width={720}
+                      height={lang === 'zh' ? 516 : 578}
+                      sizes="(min-width: 1024px) 340px, 90vw"
+                      className="block h-auto w-full"
+                    />
+                  </div>
+                )}
               </motion.div>
             );
           })}

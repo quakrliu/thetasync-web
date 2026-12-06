@@ -3,6 +3,7 @@ export const translations = {
     // Header
     'nav.features': 'Features',
     'nav.meditation': 'Meditation',
+    'nav.flow': 'How It Works',
     'nav.faq': 'FAQ',
     'nav.download': 'Notify Me',
 
@@ -28,20 +29,10 @@ export const translations = {
       'Traditional belief exploration needs two people. Practicing solo means you hit a wall — no one to ask the right questions when you get stuck.',
     'pain.1.solution': 'AI Belief Coach available 24/7 — no partner needed',
 
-    'pain.2.problem': 'Hard to stay consistent',
-    'pain.2.detail':
-      'Without structure or accountability, daily practice fades. You skip a day, then a week, and lose momentum on your inner journey.',
-    'pain.2.solution': 'Daily affirmations, streak tracking & gentle reminders',
-
     'pain.3.problem': 'Complex steps to memorize',
     'pain.3.detail':
       'The meditation ascension sequence, ritual wording, and awareness layer framework are hard to remember — especially for beginners.',
     'pain.3.solution': 'Guided voice meditation & automated ritual scripts',
-
-    'pain.4.problem': 'Insights slip away',
-    'pain.4.detail':
-      'A belief you uncovered last month, the words that came up in meditation — without a place to keep them, they fade.',
-    'pain.4.solution': 'A private belief journal on your phone to revisit anytime',
 
     'pain.5.problem': 'Sessions are expensive',
     'pain.5.detail':
@@ -49,10 +40,27 @@ export const translations = {
     'pain.5.solution':
       'Try the AI coach 3 times free, then practice every day with a subscription',
 
-    'pain.6.problem': 'Language barriers',
-    'pain.6.detail':
-      'Most resources and practitioners only work in English. Non-English speakers struggle to find quality guidance in their native language.',
-    'pain.6.solution': 'Full bilingual support — English & Traditional Chinese',
+    // Flow
+    'flow.badge': 'One session',
+    'flow.title': 'Four steps,',
+    'flow.titleHighlight': 'all in one app',
+    'flow.subtitle':
+      'Every step has voice guidance. You can stop at any step and come back another day.',
+    'flow.1.title': 'Rise in meditation',
+    'flow.1.desc':
+      'A voice guides you to relax and rise to Source, so you begin from a calm, focused state.',
+    'flow.1.where': 'Meditate tab',
+    'flow.2.title': 'Explore with the coach',
+    'flow.2.desc':
+      'Just talk. The coach asks one question at a time, from what troubles you down to the belief underneath.',
+    'flow.2.where': 'Coach tab',
+    'flow.3.title': 'Release and replace',
+    'flow.3.desc':
+      'Only with your permission, let the old belief go and welcome the one you would rather live by.',
+    'flow.3.where': 'Coach tab',
+    'flow.4.title': 'Feel the new knowing',
+    'flow.4.desc': 'One affirmation a day. Read it, accept it, and let the feeling settle in.',
+    'flow.4.where': 'Home tab',
 
     // Features
     'features.badge': 'Core Features',
@@ -62,6 +70,7 @@ export const translations = {
       'A complete belief transformation toolkit designed to support your daily practice and spiritual growth.',
 
     'features.digging.title': 'AI Belief Coach',
+    'features.digging.voice': 'A spoken conversation',
     'features.digging.desc':
       'Have a real-time voice conversation with an AI coach guided by deep belief exploration techniques. Uncover root beliefs across all four layers of awareness — Conscious, Inherited, Collective, and Essence.',
 
@@ -85,6 +94,13 @@ export const translations = {
     'features.ritual.desc':
       'Complete the full belief transformation process — release negative beliefs from all four layers of awareness, replace with positive ones, and seal with the light of Source.',
 
+    'features.bilingual.title': 'Chinese & English voice',
+    'features.bilingual.desc':
+      'Talk with the coach and hear every meditation in English or Traditional Chinese.',
+    'features.coachShotAlt': 'AI belief coach screen',
+    'features.meditationShotAlt': 'Meditation screen with guided, affirmation and free modes',
+    'features.affirmationShotAlt': 'Daily affirmation card from the app',
+
     // Meditation Preview
     'meditation.badge': 'Guided Experience',
     'meditation.title': 'Ascend to',
@@ -100,6 +116,8 @@ export const translations = {
     'faq.badge': 'Common Questions',
     'faq.title': 'Frequently Asked',
     'faq.titleHighlight': 'Questions',
+    'faq.more': 'Still have a question?',
+    'faq.contact': 'Email us',
 
     'faq.1.q': 'What is ThetaSync?',
     'faq.1.a':
@@ -155,6 +173,7 @@ export const translations = {
     // Header
     'nav.features': '功能特色',
     'nav.meditation': '冥想引導',
+    'nav.flow': '練習流程',
     'nav.faq': '常見問題',
     'nav.download': '上架通知我',
 
@@ -179,29 +198,33 @@ export const translations = {
       '傳統的信念探索需要兩個人配合。獨自練習時，沒有人能在你卡住的時候問出關鍵問題，很容易觸碰到瓶頸就停下來。',
     'pain.1.solution': 'AI 信念教練 24/7 隨時待命，不需要搭檔',
 
-    'pain.2.problem': '難以持續練習',
-    'pain.2.detail':
-      '沒有固定結構和督促機制，每日練習很容易中斷。跳過一天，再跳過一週，內在成長的動能就慢慢消失了。',
-    'pain.2.solution': '每日肯定語、連續紀錄追蹤，溫和地陪伴你',
-
     'pain.3.problem': '步驟太多記不住',
     'pain.3.detail':
       '冥想上升的順序、儀式的措辭、四個意識層的架構⋯⋯這些對初學者來說特別難以記住和執行。',
     'pain.3.solution': '語音引導冥想 & 自動化儀式腳本',
-
-    'pain.4.problem': '領悟容易散落',
-    'pain.4.detail': '上個月挖到的信念、冥想時浮現的話語，沒有地方好好收著，很快就淡忘了。',
-    'pain.4.solution': '信念資料庫收在你的手機裡，隨時回顧',
 
     'pain.5.problem': '對話費用昂貴',
     'pain.5.detail':
       '找合格練習者做一次對話，費用往往在 $150–300 美元以上。深度的信念轉化需要持續多次對話。',
     'pain.5.solution': 'AI 教練可免費體驗 3 次，訂閱後每天都能練習',
 
-    'pain.6.problem': '語言障礙',
-    'pain.6.detail':
-      '大部分資源和練習者只提供英文服務。中文使用者很難找到高品質的母語引導。',
-    'pain.6.solution': '完整雙語支援——英文 & 繁體中文',
+    // Flow
+    'flow.badge': '一次練習',
+    'flow.title': '四個步驟，',
+    'flow.titleHighlight': '都在一個 App 裡',
+    'flow.subtitle': '每一步都有語音引導。你可以在任何一步停下來，改天再繼續。',
+    'flow.1.title': '冥想上升',
+    'flow.1.desc': '語音引導你放鬆，意識一路上升到源頭，在安靜專注的狀態下開始。',
+    'flow.1.where': '冥想分頁',
+    'flow.2.title': '和教練探索',
+    'flow.2.desc': '用說的就好。教練一次問一個問題，陪你從眼前的困擾一路找到底下的信念。',
+    'flow.2.where': '教練分頁',
+    'flow.3.title': '釋放與置換',
+    'flow.3.desc': '在你同意之後，釋放舊的信念，迎接你想帶著生活的新信念。',
+    'flow.3.where': '教練分頁',
+    'flow.4.title': '感受新的明白',
+    'flow.4.desc': '每天一句肯定語。讀一讀、接受它，讓新的感受留在身上。',
+    'flow.4.where': '首頁',
 
     // Features
     'features.badge': '核心功能',
@@ -210,6 +233,7 @@ export const translations = {
     'features.subtitle': '一套完整的信念轉化工具，支持你的每日練習和靈性成長。',
 
     'features.digging.title': 'AI 信念教練',
+    'features.digging.voice': '全程語音對話',
     'features.digging.desc': '與依照深層信念探索方法引導你的 AI 教練即時語音對話。揭開四個意識層——意識層、傳承層、集體層、本質層——的根源信念。',
 
     'features.meditation.title': '源頭冥想',
@@ -230,6 +254,12 @@ export const translations = {
     'features.ritual.desc':
       '完成完整的信念轉化流程——從四個意識層中釋放負面信念，置換為正面信念，並以源頭的光封印。',
 
+    'features.bilingual.title': '中英雙語語音',
+    'features.bilingual.desc': '可以用中文或英文和教練對話，冥想引導也有兩種語言。',
+    'features.coachShotAlt': 'AI 信念教練畫面',
+    'features.meditationShotAlt': '冥想畫面：引導冥想、肯定語與自由冥想',
+    'features.affirmationShotAlt': 'App 裡的每日肯定語卡片',
+
     // Meditation Preview
     'meditation.badge': '引導體驗',
     'meditation.title': '上升至',
@@ -245,6 +275,8 @@ export const translations = {
     'faq.badge': '常見問題',
     'faq.title': '常見',
     'faq.titleHighlight': '問答',
+    'faq.more': '還有其他問題嗎？',
+    'faq.contact': '寫信給我們',
 
     'faq.1.q': '什麼是希塔之引？',
     'faq.1.a':

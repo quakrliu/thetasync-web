@@ -24,11 +24,11 @@ export default function MeditationPreview() {
   ];
 
   return (
-    <section id="meditation" className="relative py-24 sm:py-32 overflow-hidden">
+    <section id="meditation" className="relative scroll-mt-20 py-24 sm:py-32 overflow-hidden">
       {/* Background glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full bg-[#E3B169]/3 blur-[150px]" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Left: content */}
           <div>
@@ -36,7 +36,7 @@ export default function MeditationPreview() {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="inline-flex items-center px-4 py-2 rounded-full border border-[#E3B169]/30 bg-[#E3B169]/10 text-[#E3B169] text-sm mb-6"
+              className="text-sm font-medium tracking-wide text-[#E3B169] mb-4"
             >
               {t('meditation.badge')}
             </motion.div>
@@ -49,7 +49,7 @@ export default function MeditationPreview() {
               className="text-3xl sm:text-4xl md:text-5xl font-bold text-white"
             >
               {t('meditation.title')}{' '}
-              <span className="bg-gradient-to-r from-[#E3B169] to-[#F0CB8E] bg-clip-text text-transparent">
+              <span className="text-[#E3B169]">
                 {t('meditation.titleHighlight')}
               </span>
             </motion.h2>
