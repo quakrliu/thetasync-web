@@ -72,8 +72,8 @@ function PrivacyContent() {
                 <li>
                   <strong className="text-white/90">{isZh ? 'IP 位址' : 'IP address'}</strong>
                   {isZh
-                    ? '：發給識別碼時，伺服器會依 IP 位址記錄當天發出的數量，以防止大量註冊的濫用。'
-                    : ': When an identifier is issued, the server counts how many were issued to each IP address that day, to prevent abuse through mass sign-ups.'}
+                    ? '：發給識別碼時，伺服器會依 IP 位址記錄當天發出的數量，以防止大量註冊的濫用。以上識別碼與 IP 的次數紀錄，超過 7 天會自動刪除。'
+                    : ': When an identifier is issued, the server counts how many were issued to each IP address that day, to prevent abuse through mass sign-ups. These identifier and IP counts are deleted automatically once they are more than 7 days old.'}
                 </li>
                 <li>
                   <strong className="text-white/90">{isZh ? '等候名單 Email' : 'Waitlist email'}</strong>
@@ -110,8 +110,8 @@ function PrivacyContent() {
                 <li>
                   <strong className="text-white/90">Cloudflare</strong>
                   {isZh
-                    ? '：我們的 AI 中繼伺服器架設在 Cloudflare Workers 上。您的對話與文字內容只會經由它轉送給 Google，我們不會保存這些內容；伺服器只保存上方所述的使用次數紀錄。Cloudflare 可能依其政策保留一般的連線紀錄。'
-                    : ': Our AI relay server runs on Cloudflare Workers. Your conversation and text content only pass through it on the way to Google and are not stored by us; the server keeps only the usage counts described above. Cloudflare may keep standard connection logs under its own policy.'}
+                    ? '：我們的 AI 中繼伺服器架設在 Cloudflare Workers 上。您的對話與文字內容只會經由它轉送給 Google，我們不會保存這些內容；伺服器只保存上方所述的使用次數紀錄（超過 7 天自動刪除）。Cloudflare 可能依其政策保留一般的連線紀錄。'
+                    : ': Our AI relay server runs on Cloudflare Workers. Your conversation and text content only pass through it on the way to Google and are not stored by us; the server keeps only the usage counts described above (deleted after 7 days). Cloudflare may keep standard connection logs under its own policy.'}
                 </li>
                 <li>
                   <strong className="text-white/90">Google Gemini API</strong>
