@@ -60,8 +60,20 @@ function PrivacyContent() {
                 <li>
                   <strong className="text-white/90">{isZh ? '本地儲存的資料' : 'Locally stored data'}</strong>
                   {isZh
-                    ? '：您的信念、對話紀錄、設定和個人偏好全部儲存在您的裝置上，不會上傳至我們的伺服器。'
-                    : ': Your beliefs, session history, settings, and personal preferences are all stored locally on your device and are never uploaded to our servers.'}
+                    ? '：您的信念、練習與對話紀錄、設定和個人偏好全部儲存在您的裝置上，不會保存在我們的伺服器。使用 AI 功能時會送出哪些內容，請見下方「第三方服務」。'
+                    : ': Your beliefs, practice and session history, settings, and personal preferences are all stored on your device and are never kept on our servers. For what is sent when you use AI features, see Third-Party Services below.'}
+                </li>
+                <li>
+                  <strong className="text-white/90">{isZh ? 'AI 使用次數' : 'AI usage counts'}</strong>
+                  {isZh
+                    ? '：第一次使用 AI 功能時，App 會向我們的伺服器取得一組隨機產生的識別碼（不含姓名、Email 或裝置資訊）。伺服器只記錄這組識別碼每天使用 AI 功能的次數，用於每日使用上限與防止濫用。'
+                    : ': The first time you use an AI feature, the app gets a randomly generated identifier from our server (it contains no name, email, or device information). The server records only how many times that identifier uses AI features each day, to apply a daily limit and prevent abuse.'}
+                </li>
+                <li>
+                  <strong className="text-white/90">{isZh ? 'IP 位址' : 'IP address'}</strong>
+                  {isZh
+                    ? '：發給識別碼時，伺服器會依 IP 位址記錄當天發出的數量，以防止大量註冊的濫用。'
+                    : ': When an identifier is issued, the server counts how many were issued to each IP address that day, to prevent abuse through mass sign-ups.'}
                 </li>
                 <li>
                   <strong className="text-white/90">{isZh ? '等候名單 Email' : 'Waitlist email'}</strong>
@@ -79,8 +91,8 @@ function PrivacyContent() {
               </h2>
               <p>
                 {isZh
-                  ? '所有個人資料，包括您的信念資料庫、對話記錄、連續紀錄及偏好設定，均使用 AsyncStorage 儲存在您的裝置上。您可以隨時透過應用程式的設定匯出或刪除這些資料。我們無法存取這些本地儲存的資料。'
-                  : 'All personal data — including your belief database, conversation history, streak records, and preferences — is stored on your device using AsyncStorage. You can export or delete this data at any time through the app settings. We have no access to this locally stored data.'}
+                  ? '所有個人資料，包括您的信念資料庫、練習與冥想紀錄、對話記錄、肯定語日誌、連續紀錄及偏好設定，均儲存在您的裝置上，我們無法存取。您可以隨時在應用程式的設定中匯出或匯入備份，或使用「清除所有資料」刪除全部資料。匯出的備份檔存放在您自行選擇的位置；若存到雲端硬碟等服務，將適用該服務的隱私政策。每日練習提醒是在您裝置上排程的本機通知，不經過我們的伺服器。'
+                  : 'All personal data — including your belief database, practice and meditation history, conversation history, affirmation journal, streak records, and preferences — is stored on your device, and we have no access to it. You can export or import a backup in the app settings at any time, or delete everything with "Clear All Data". An exported backup file is saved wherever you choose; if you save it to a service such as cloud storage, that service\'s privacy policy applies. The daily practice reminder is a local notification scheduled on your device and does not go through our servers.'}
               </p>
             </section>
 
@@ -91,33 +103,39 @@ function PrivacyContent() {
               </h2>
               <p className="mb-3">
                 {isZh
-                  ? '為提供 AI 功能，希塔之引會與以下第三方服務互動。使用這些功能時，相關資料會傳送至這些服務進行處理：'
-                  : 'To provide AI-powered features, ThetaSync interacts with the following third-party services. When using these features, relevant data is sent to these services for processing:'}
+                  ? '希塔之引會與以下第三方服務互動。使用相關功能時，所需的資料會傳送至這些服務進行處理：'
+                  : 'ThetaSync interacts with the following third-party services. When you use the related features, the data they need is sent to these services for processing:'}
               </p>
               <ul className="list-disc list-inside space-y-2 ml-2">
                 <li>
+                  <strong className="text-white/90">Cloudflare</strong>
+                  {isZh
+                    ? '：我們的 AI 中繼伺服器架設在 Cloudflare Workers 上。您的對話與文字內容只會經由它轉送給 Google，我們不會保存這些內容；伺服器只保存上方所述的使用次數紀錄。Cloudflare 可能依其政策保留一般的連線紀錄。'
+                    : ': Our AI relay server runs on Cloudflare Workers. Your conversation and text content only pass through it on the way to Google and are not stored by us; the server keeps only the usage counts described above. Cloudflare may keep standard connection logs under its own policy.'}
+                </li>
+                <li>
                   <strong className="text-white/90">Google Gemini API</strong>
                   {isZh
-                    ? '：用於 AI 信念教練功能。您的對話內容會傳送至 Google 的伺服器進行處理。請參閱 Google 的隱私政策了解詳情。'
-                    : ': Powers the AI Belief Coach. Your conversation content is sent to Google servers for processing. Please refer to Google\'s Privacy Policy for details.'}
+                    ? '：用於 AI 教練對話、對話總結、每日肯定語、個人化冥想與信念分析。使用這些功能時，您的對話內容，以及產生個人化內容所需的信念與肯定語紀錄，會傳送至 Google 的伺服器處理。請參閱 Google 的隱私政策了解詳情。'
+                    : ': Powers the AI coach conversation, session summaries, daily affirmations, personalized meditations, and belief insights. When you use these features, your conversation content, and the belief and affirmation records needed to personalize the result, are sent to Google servers for processing. Please refer to Google\'s Privacy Policy for details.'}
                 </li>
                 <li>
-                  <strong className="text-white/90">Google Cloud Text-to-Speech</strong>
+                  <strong className="text-white/90">{isZh ? 'Google Gemini 語音合成' : 'Google Gemini speech generation'}</strong>
                   {isZh
-                    ? '：用於語音合成功能。文字內容會傳送至 Google 進行語音合成處理。'
-                    : ': Used for voice synthesis. Text content is sent to Google for speech generation.'}
+                    ? '：教練與冥想的語音由 Google 的 Gemini 語音模型產生，要朗讀的文字會傳送至 Google 進行語音合成。'
+                    : ': The voice of the coach and meditations is generated by Google\'s Gemini speech model; the text to be read aloud is sent to Google for speech generation.'}
                 </li>
                 <li>
-                  <strong className="text-white/90">OpenAI Whisper API</strong>
+                  <strong className="text-white/90">{isZh ? '裝置的語音辨識服務' : 'Your device\'s speech recognition'}</strong>
                   {isZh
-                    ? '：用於語音辨識功能（備用方案）。錄音內容會傳送至 OpenAI 進行轉錄。'
-                    : ': Used for speech recognition (fallback). Audio recordings are sent to OpenAI for transcription.'}
+                    ? '：您用說的內容，會由手機內建的語音辨識服務轉成文字（Android 通常由 Google 提供，iOS 由 Apple 提供），您的語音可能會傳送至該服務供應商處理。App 不會保存您的錄音，也不會把錄音傳給我們。'
+                    : ': What you say is turned into text by the speech recognition service built into your phone (usually provided by Google on Android and by Apple on iOS), which may send your voice to that provider for processing. The app does not save your recordings and does not send them to us.'}
                 </li>
                 <li>
                   <strong className="text-white/90">Adapty</strong>
                   {isZh
-                    ? '：用於管理應用程式內訂閱。Adapty 會處理您的訂閱狀態和交易資訊（透過 Apple App Store / Google Play 處理），但不會收集您的個人使用資料或應用程式內容。請參閱 Adapty 的隱私政策了解詳情。'
-                    : ': Used to manage in-app subscriptions. Adapty processes your subscription status and transaction information (handled through Apple App Store / Google Play) but does not collect your personal usage data or app content. Please refer to the Adapty Privacy Policy for details.'}
+                    ? '：用於管理應用程式內訂閱。Adapty 會建立一組匿名的使用者識別碼，並處理您的訂閱狀態和交易資訊（透過 Apple App Store / Google Play 處理），但不會收到您的信念、對話等應用程式內容。請參閱 Adapty 的隱私政策了解詳情。'
+                    : ': Used to manage in-app subscriptions. Adapty creates an anonymous user identifier and processes your subscription status and transaction information (handled through Apple App Store / Google Play), but does not receive your beliefs, conversations, or other app content. Please refer to the Adapty Privacy Policy for details.'}
                 </li>
               </ul>
               <p className="mt-3">
@@ -146,8 +164,8 @@ function PrivacyContent() {
               </h2>
               <p>
                 {isZh
-                  ? '由於您的個人資料儲存在您的裝置上，資料安全主要取決於您裝置的安全性。我們建議您使用裝置密碼鎖定，並定期使用應用程式內的匯出功能備份您的資料。'
-                  : 'Since your personal data is stored on your device, data security is primarily dependent on your device security. We recommend using device passcode protection and regularly backing up your data using the in-app export feature.'}
+                  ? '傳送給 AI 服務的資料都經過加密連線（HTTPS）傳輸。由於您的個人資料儲存在您的裝置上，資料安全主要取決於您裝置的安全性。我們建議您使用裝置密碼鎖定，並定期使用應用程式內的匯出功能備份您的資料。'
+                  : 'Data sent to AI services travels over encrypted connections (HTTPS). Since your personal data is stored on your device, data security is primarily dependent on your device security. We recommend using device passcode protection and regularly backing up your data using the in-app export feature.'}
               </p>
             </section>
 

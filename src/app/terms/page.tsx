@@ -40,8 +40,8 @@ function TermsContent() {
               </h2>
               <p>
                 {isZh
-                  ? '希塔之引是一款冥想與個人成長輔助工具，提供以下功能：AI 驅動的信念探索教練、源頭引導冥想、每日肯定語、信念資料庫管理，以及釋放與重塑引導。'
-                  : 'ThetaSync is a meditation and personal growth companion app that provides: an AI-powered belief exploration coach, Source guided meditation, daily affirmations, belief database management, and release & transform guidance.'}
+                  ? '希塔之引是一款冥想與個人成長輔助工具，提供以下功能：AI 語音信念探索教練（可用說的或打字）、源頭引導冥想與個人化冥想、每日肯定語與肯定語日誌、信念資料庫（依層級與主題整理）、釋放與重塑引導、肌肉測試自我練習、練習紀錄與回顧、每日練習提醒，以及資料備份與匯入。每日練習提醒預設為關閉，開啟後會在您選擇的時段發送本機通知，可隨時關閉。部分功能需要網路連線。'
+                  : 'ThetaSync is a meditation and personal growth companion app that provides: an AI voice belief exploration coach (speak or type), Source guided meditation and personalized meditations, daily affirmations and an affirmation journal, a belief database organized by level and topic, release & transform guidance, muscle testing self-practice, practice history and reflections, a daily practice reminder, and data backup and import. The daily practice reminder is off by default; once turned on, it sends a local notification at the time of day you choose, and you can turn it off at any time. Some features require an internet connection.'}
               </p>
             </section>
 
@@ -58,6 +58,11 @@ function TermsContent() {
                   {isZh
                     ? '希塔之引是一款冥想與個人成長工具，不提供醫療、心理或治療建議，亦不能替代專業醫療服務。本應用程式不用於診斷、治療、治癒或預防任何疾病或健康狀況。如有健康疑慮，請諮詢合格的醫療專業人士。'
                     : 'ThetaSync is a meditation and personal growth tool. It does not provide medical, psychological, or therapeutic advice and is not a substitute for professional healthcare. The App is not intended to diagnose, treat, cure, or prevent any disease or health condition. Consult a qualified healthcare professional for any health concerns.'}
+                </p>
+                <p className="mt-3">
+                  {isZh
+                    ? '本應用程式不是危機處理服務。如果您有傷害自己或他人的念頭，或正處於危險中，請立即撥打 119 或 110；想找人聊聊，可撥 1925 安心專線（24 小時）或 1995 生命線。AI 教練察覺相關訊號時會停止引導並提供求助資訊，但無法保證每次都能辨識。'
+                    : 'The App is not a crisis service. If you are thinking about harming yourself or someone else, or you are in danger, contact your local emergency number right away (in Taiwan, call 119 or 110; to talk to someone, call the 1925 Mental Health Hotline, 24 hours, or Lifeline at 1995). The AI coach stops the exploration and shares where to find help when it notices such signs, but it cannot be guaranteed to recognize them every time.'}
                 </p>
               </div>
             </section>
@@ -114,8 +119,8 @@ function TermsContent() {
               </h2>
               <p>
                 {isZh
-                  ? '希塔之引的 AI 功能由第三方服務（包括 Google Gemini 和 Google Cloud TTS）提供支援。AI 生成的回應僅供參考和引導之用，可能不完全準確。我們對 AI 功能所提供的建議或回應不承擔責任。AI 功能的可用性取決於第三方服務，可能會因服務中斷而暫時無法使用。'
-                  : 'ThetaSync\'s AI features are powered by third-party services including Google Gemini and Google Cloud TTS. AI-generated responses are provided for guidance and informational purposes only and may not always be accurate. We are not responsible for any advice or responses provided by the AI features. Availability of AI features depends on third-party services and may be temporarily unavailable due to service disruptions.'}
+                  ? '希塔之引的 AI 功能（教練的對話與語音）由 Google Gemini 提供，並經由我們的伺服器轉送。AI 生成的回應僅供參考和引導之用，可能不完全準確；AI 教練只負責陪伴與提問，是否進行練習、如何理解自己的信念，都由您自己決定。我們對 AI 功能所提供的建議或回應不承擔責任。為防止濫用，AI 功能設有每日使用上限。AI 功能需要網路連線，其可用性取決於第三方服務，可能會因服務中斷而暫時無法使用。'
+                  : 'ThetaSync\'s AI features (the coach\'s conversation and voice) are powered by Google Gemini and relayed through our server. AI-generated responses are provided for guidance and informational purposes only and may not always be accurate; the AI coach only accompanies you and asks questions, and whether to practice and how to understand your own beliefs is always your decision. We are not responsible for any advice or responses provided by the AI features. To prevent abuse, AI features have a daily usage limit. AI features need an internet connection, and their availability depends on third-party services, so they may be temporarily unavailable due to service disruptions.'}
               </p>
             </section>
 
@@ -150,8 +155,8 @@ function TermsContent() {
               </h2>
               <p>
                 {isZh
-                  ? '您的資料儲存在您的裝置本地端。我們不負責因裝置損壞、遺失或應用程式刪除而導致的資料遺失。我們強烈建議您定期使用應用程式內的匯出功能備份資料。'
-                  : 'Your data is stored locally on your device. We are not responsible for data loss due to device damage, loss, or app deletion. We strongly recommend regularly backing up your data using the in-app export feature.'}
+                  ? '您的資料儲存在您的裝置本地端，我們的伺服器沒有副本，因此無法替您找回。我們不負責因裝置損壞、遺失、應用程式刪除或使用「清除所有資料」而導致的資料遺失。我們強烈建議您定期使用應用程式內的匯出功能備份資料；匯入備份會取代裝置上現有的資料。'
+                  : 'Your data is stored locally on your device. Our servers hold no copy, so we cannot recover it for you. We are not responsible for data loss due to device damage, loss, app deletion, or using "Clear All Data". We strongly recommend regularly backing up your data using the in-app export feature; importing a backup replaces the data currently on the device.'}
               </p>
             </section>
 
@@ -169,6 +174,11 @@ function TermsContent() {
               <ul className="list-disc list-inside space-y-2 ml-2">
                 <li>
                   {isZh
+                    ? '免費版可試用部分功能（例如一定次數的 AI 信念探索對話與引導冥想）。實際可用的內容與次數，以及 Premium 包含的內容，以應用程式內顯示為準。'
+                    : 'The free version lets you try some features (such as a limited number of AI belief exploration sessions and guided meditations). What is available, how many times, and what Premium includes are as shown in the App.'}
+                </li>
+                <li>
+                  {isZh
                     ? '訂閱費用將透過您的 Apple ID 或 Google Play 帳戶收取。'
                     : 'Subscription fees are charged through your Apple ID or Google Play account.'}
                 </li>
@@ -181,6 +191,11 @@ function TermsContent() {
                   {isZh
                     ? '您可以隨時在裝置的設定中管理或取消訂閱：iOS 請前往「設定 > Apple ID > 訂閱項目」；Android 請前往「Google Play > 訂閱」。'
                     : 'You can manage or cancel your subscription at any time in your device settings: on iOS, go to Settings > Apple ID > Subscriptions; on Android, go to Google Play > Subscriptions.'}
+                </li>
+                <li>
+                  {isZh
+                    ? '更換裝置或重新安裝應用程式後，可在訂閱頁面使用「恢復購買」找回有效的訂閱。'
+                    : 'After changing devices or reinstalling the App, you can use "Restore Purchases" on the subscription page to recover an active subscription.'}
                 </li>
                 <li>
                   {isZh
