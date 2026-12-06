@@ -2,45 +2,36 @@
 
 import { useI18n } from '@/i18n/context';
 import { motion } from 'framer-motion';
-import { UserX, CalendarOff, BookOpen, BookMarked, DollarSign, Languages, ArrowRight, CheckCircle } from 'lucide-react';
+import { CheckCircle } from 'lucide-react';
 
-const painData = [
-  { key: '1', icon: UserX, color: '#E0806F' },
-  { key: '2', icon: CalendarOff, color: '#E0806F' },
-  { key: '3', icon: BookOpen, color: '#E0806F' },
-  { key: '4', icon: BookMarked, color: '#E0806F' },
-  { key: '5', icon: DollarSign, color: '#E0806F' },
-  { key: '6', icon: Languages, color: '#E0806F' },
-];
+// Three problems; the rest of the old list now lives in the feature grid.
+const painKeys = ['1', '3', '5'] as const;
 
 export default function PainPoints() {
   const { t } = useI18n();
 
   return (
     <section className="relative py-24 sm:py-32">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 px-6 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
         {/* Section header */}
-        <div className="text-center mb-16">
-          <motion.div
+        <div className="self-start lg:sticky lg:top-28">
+          <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="inline-flex items-center px-4 py-2 rounded-full border border-[#E0806F]/30 bg-[#E0806F]/10 text-[#E0806F] text-sm mb-6"
+            className="text-sm font-medium tracking-wide text-[#E0806F]"
           >
-            {t('pain.badge' as any)}
-          </motion.div>
+            {t('pain.badge')}
+          </motion.p>
 
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            className="text-3xl sm:text-4xl md:text-5xl font-bold text-white"
+            className="mt-4 text-balance text-3xl font-bold leading-tight text-white sm:text-4xl md:text-5xl"
           >
-            {t('pain.title' as any)}{' '}
-            <span className="bg-gradient-to-r from-[#E0806F] to-[#EBA393] bg-clip-text text-transparent">
-              {t('pain.titleHighlight' as any)}
-            </span>
+            {t('pain.title')} <span className="text-[#E0806F]">{t('pain.titleHighlight')}</span>
           </motion.h2>
 
           <motion.p
@@ -48,72 +39,35 @@ export default function PainPoints() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
-            className="mt-4 text-lg text-white/50 max-w-2xl mx-auto"
+            className="mt-5 max-w-md text-pretty text-lg leading-relaxed text-white/55"
           >
-            {t('pain.subtitle' as any)}
+            {t('pain.subtitle')}
           </motion.p>
         </div>
 
-        {/* Pain point cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {painData.map((pain, i) => {
-            const Icon = pain.icon;
-            return (
-              <motion.div
-                key={pain.key}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
-                className="group relative rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-sm p-6 hover:border-white/20 transition-all duration-300 overflow-hidden"
-              >
-                {/* Top: problem */}
-                <div className="flex items-start gap-3 mb-3">
-                  <div className="w-10 h-10 rounded-xl bg-[#E0806F]/15 flex items-center justify-center shrink-0">
-                    <Icon className="w-5 h-5 text-[#E0806F]" />
-                  </div>
-                  <h3 className="text-white font-semibold text-lg leading-snug pt-1.5">
-                    {t(`pain.${pain.key}.problem` as any)}
-                  </h3>
-                </div>
-
-                {/* Detail */}
-                <p className="text-white/40 text-sm leading-relaxed mb-4 pl-[52px]">
-                  {t(`pain.${pain.key}.detail` as any)}
+        {/* Problems */}
+        <ol className="divide-y divide-white/10 border-y border-white/10">
+          {painKeys.map((key, i) => (
+            <motion.li
+              key={key}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: i * 0.1 }}
+              className="grid grid-cols-[2.5rem_1fr] gap-4 py-8 sm:grid-cols-[3.5rem_1fr]"
+            >
+              <span className="pt-1 font-mono text-sm text-white/35">0{i + 1}</span>
+              <div>
+                <h3 className="text-xl font-semibold text-white">{t(`pain.${key}.problem`)}</h3>
+                <p className="mt-2 max-w-prose leading-relaxed text-white/50">{t(`pain.${key}.detail`)}</p>
+                <p className="mt-4 flex items-start gap-2 font-medium leading-snug text-[#6FBFAD]">
+                  <CheckCircle className="mt-0.5 h-4 w-4 shrink-0" />
+                  {t(`pain.${key}.solution`)}
                 </p>
-
-                {/* Divider */}
-                <div className="border-t border-white/5 mx-0 my-4" />
-
-                {/* Solution */}
-                <div className="flex items-start gap-2 pl-[52px]">
-                  <CheckCircle className="w-4 h-4 text-[#6FBFAD] shrink-0 mt-0.5" />
-                  <p className="text-[#6FBFAD] text-sm font-medium leading-snug">
-                    {t(`pain.${pain.key}.solution` as any)}
-                  </p>
-                </div>
-              </motion.div>
-            );
-          })}
-        </div>
-
-        {/* Transition arrow to features */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          className="flex justify-center mt-16"
-        >
-          <a
-            href="#features"
-            className="flex items-center gap-2 text-[#E3B169] hover:text-[#F0CB8E] transition-colors group"
-          >
-            <span className="text-sm font-medium">
-              {t('hero.ctaSecondary')}
-            </span>
-            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-          </a>
-        </motion.div>
+              </div>
+            </motion.li>
+          ))}
+        </ol>
       </div>
     </section>
   );

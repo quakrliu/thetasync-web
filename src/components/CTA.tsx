@@ -38,7 +38,7 @@ export default function CTA() {
   };
 
   return (
-    <section id="cta" className="relative py-24 sm:py-32 overflow-hidden">
+    <section id="cta" className="relative scroll-mt-20 py-24 sm:py-32 overflow-hidden">
       {/* Background glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-[#E3B169]/5 blur-[120px]" />
 
@@ -51,7 +51,7 @@ export default function CTA() {
         >
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white">
             {t('cta.title')}{' '}
-            <span className="bg-gradient-to-r from-[#E3B169] to-[#F0CB8E] bg-clip-text text-transparent">
+            <span className="text-[#E3B169]">
               {t('cta.titleHighlight')}
             </span>
           </h2>
@@ -84,7 +84,7 @@ export default function CTA() {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full sm:w-auto px-6 py-3 rounded-full bg-gradient-to-r from-[#E3B169] to-[#F0CB8E] text-[#1B1409] font-semibold hover:shadow-lg hover:shadow-[#E3B169]/25 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+                className="w-full sm:w-auto px-6 py-3 rounded-full bg-[#E3B169] hover:bg-[#ECC386] active:scale-[0.98] text-[#1B1409] font-semibold hover:shadow-lg hover:shadow-[#E3B169]/25 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
               >
                 {loading ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
                 {t('cta.button')}

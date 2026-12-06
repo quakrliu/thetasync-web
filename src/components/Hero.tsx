@@ -2,174 +2,111 @@
 
 import { useI18n } from '@/i18n/context';
 import { motion } from 'framer-motion';
-import { Sparkles, ArrowDown } from 'lucide-react';
+import { ArrowRight, Sparkles } from 'lucide-react';
+import PhoneFrame from './PhoneFrame';
+
+// Fixed star positions so the server and browser render the same sky.
+const stars = Array.from({ length: 40 }, (_, i) => ({
+  left: (i * 37.7 + 11) % 100,
+  top: (i * 61.3 + 7) % 100,
+  duration: 2 + (i % 5) * 0.6,
+  delay: (i % 7) * 0.3,
+}));
+
+const fadeUp = (delay: number) => ({
+  initial: { opacity: 0, y: 20 },
+  animate: { opacity: 1, y: 0 },
+  transition: { duration: 0.6, delay },
+});
 
 export default function Hero() {
-  const { t } = useI18n();
+  const { locale, t } = useI18n();
+  const lang = locale === 'zh-TW' ? 'zh' : 'en';
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+    <section className="relative flex min-h-[100dvh] items-center overflow-hidden pb-20 pt-28 lg:pb-24 lg:pt-32">
       {/* Background effects: aurora above, candlelight glow below */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="aurora" />
-        <div className="absolute bottom-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] rounded-full bg-[#E3B169]/5 blur-[120px]" />
+        <div className="absolute bottom-0 right-[10%] h-[520px] w-[520px] rounded-full bg-[#E3B169]/[0.06] blur-[130px]" />
       </div>
 
-      {/* Stars / particles */}
+      {/* Stars */}
       <div className="absolute inset-0 overflow-hidden">
-        {[...Array(50)].map((_, i) => (
+        {stars.map((star, i) => (
           <motion.div
             key={i}
-            className="absolute w-1 h-1 bg-white/30 rounded-full"
-            style={{
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
-            }}
-            animate={{
-              opacity: [0.2, 0.8, 0.2],
-              scale: [1, 1.5, 1],
-            }}
-            transition={{
-              duration: 2 + Math.random() * 3,
-              repeat: Infinity,
-              delay: Math.random() * 2,
-            }}
+            className="absolute h-1 w-1 rounded-full bg-white/30"
+            style={{ left: `${star.left}%`, top: `${star.top}%` }}
+            animate={{ opacity: [0.2, 0.8, 0.2], scale: [1, 1.5, 1] }}
+            transition={{ duration: star.duration, repeat: Infinity, delay: star.delay }}
           />
         ))}
       </div>
 
-      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        {/* Badge */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#E3B169]/30 bg-[#E3B169]/10 text-[#E3B169] text-sm mb-8"
-        >
-          <Sparkles className="w-4 h-4" />
-          {t('hero.badge')}
-        </motion.div>
+      <div className="relative z-10 mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-16 px-6 lg:grid-cols-[1.2fr_0.8fr] lg:gap-12">
+        {/* Copy */}
+        <div>
+          <motion.p {...fadeUp(0)} className="flex items-center gap-2 text-sm font-medium tracking-wide text-[#E3B169]">
+            <Sparkles className="h-4 w-4" />
+            {t('hero.badge')}
+          </motion.p>
 
-        {/* Title */}
-        <motion.h1
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.1 }}
-          className="text-4xl sm:text-5xl md:text-7xl font-bold text-white leading-tight"
-        >
-          {t('hero.title')}
-          <br />
-          <span className="bg-gradient-to-r from-[#E3B169] to-[#F0CB8E] bg-clip-text text-transparent">
-            {t('hero.titleHighlight')}
-          </span>
-        </motion.h1>
-
-        {/* Subtitle */}
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-          className="mt-6 text-lg sm:text-xl text-white/60 max-w-3xl mx-auto leading-relaxed"
-        >
-          {t('hero.subtitle')}
-        </motion.p>
-
-        {/* CTA buttons */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.3 }}
-          className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4"
-        >
-          <a
-            href="#cta"
-            className="px-8 py-3.5 rounded-full bg-gradient-to-r from-[#E3B169] to-[#F0CB8E] text-[#1B1409] font-semibold text-lg hover:shadow-xl hover:shadow-[#E3B169]/25 transition-all hover:scale-105"
+          <motion.h1
+            {...fadeUp(0.1)}
+            className="mt-6 text-balance text-[2.6rem] font-bold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-[3.25rem]"
           >
-            {t('hero.cta')}
-          </a>
-          <a
-            href="#features"
-            className="px-8 py-3.5 rounded-full border border-white/20 text-white hover:border-[#E3B169]/50 hover:text-[#E3B169] transition-all"
-          >
-            {t('hero.ctaSecondary')}
-          </a>
-        </motion.div>
+            {t('hero.title')}
+            <br />
+            <span className="text-[#E3B169]">{t('hero.titleHighlight')}</span>
+          </motion.h1>
 
-        {/* Coming soon */}
-        <motion.p
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.6, delay: 0.5 }}
-          className="mt-8 text-sm text-white/40"
-        >
-          {t('hero.comingSoon')}
-        </motion.p>
+          <motion.p {...fadeUp(0.2)} className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-white/65">
+            {t('hero.subtitle')}
+          </motion.p>
 
-        {/* Phone mockup */}
+          <motion.div {...fadeUp(0.3)} className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
+            <a
+              href="#cta"
+              className="rounded-full bg-[#E3B169] px-7 py-3.5 text-lg font-semibold text-[#1B1409] transition hover:bg-[#ECC386] hover:shadow-xl hover:shadow-[#E3B169]/20 active:scale-[0.98]"
+            >
+              {t('hero.cta')}
+            </a>
+            <a href="#flow" className="group inline-flex items-center gap-2 text-white/75 transition-colors hover:text-white">
+              {t('hero.ctaSecondary')}
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+            </a>
+          </motion.div>
+
+          <motion.p {...fadeUp(0.45)} className="mt-6 text-sm text-white/45">
+            {t('hero.comingSoon')}
+          </motion.p>
+        </div>
+
+        {/* Real app screens: coach in front, meditation behind */}
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.4 }}
-          className="mt-16 relative"
+          transition={{ duration: 0.8, delay: 0.3 }}
+          className="relative mx-auto w-[250px] sm:w-[400px] lg:mr-0 lg:w-[420px]"
         >
-          <div className="relative mx-auto w-[280px] h-[560px] rounded-[3rem] border-2 border-white/10 bg-gradient-to-b from-[#121C20] to-[#0A1114] shadow-2xl shadow-[#E3B169]/10 overflow-hidden">
-            {/* Screen content mockup */}
-            <div className="absolute inset-4 rounded-[2.2rem] overflow-hidden bg-[#0A1114]">
-              {/* Status bar */}
-              <div className="h-10 flex items-center justify-center">
-                <div className="w-20 h-5 rounded-full bg-black" />
-              </div>
-              {/* App content mock */}
-              <div className="p-4 space-y-4">
-                <div className="text-center">
-                  <div className="text-[#E3B169] text-xs font-medium">ThetaSync</div>
-                  <div className="text-white text-sm font-semibold mt-1">Good Morning</div>
-                  <div className="text-white/50 text-[10px] mt-0.5">Daily connection with Creator</div>
-                </div>
-
-                {/* Streak badge */}
-                <div className="flex justify-center">
-                  <div className="px-3 py-1 rounded-full bg-[#E3B169]/15 border border-[#E3B169]/30">
-                    <span className="text-[#E3B169] text-[10px]">🔥 7 Day Streak</span>
-                  </div>
-                </div>
-
-                {/* Affirmation card */}
-                <div className="rounded-2xl bg-white/5 border border-white/10 p-3 backdrop-blur">
-                  <div className="text-white/40 text-[9px] uppercase tracking-wider">Daily Download</div>
-                  <div className="text-white text-[11px] mt-1.5 leading-relaxed">
-                    I know what it feels like to live without fear.
-                  </div>
-                  <div className="mt-2 py-1.5 rounded-full bg-gradient-to-r from-[#E3B169] to-[#F0CB8E] text-center">
-                    <span className="text-[#1B1409] text-[10px] font-semibold">Accept & Download</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Pulsing orb overlay */}
-            <motion.div
-              className="absolute bottom-20 left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-[#E3B169]/20"
-              animate={{
-                scale: [1, 1.3, 1],
-                opacity: [0.3, 0.6, 0.3],
-              }}
-              transition={{
-                duration: 3,
-                repeat: Infinity,
-                ease: 'easeInOut',
-              }}
-            />
-          </div>
-        </motion.div>
-
-        {/* Scroll indicator */}
-        <motion.div
-          className="mt-12"
-          animate={{ y: [0, 8, 0] }}
-          transition={{ duration: 2, repeat: Infinity }}
-        >
-          <ArrowDown className="w-5 h-5 text-white/30 mx-auto" />
+          <PhoneFrame
+            src={`/screens/${lang}-meditate.webp`}
+            alt={t('features.meditationShotAlt')}
+            width={720}
+            height={1500}
+            sizes="230px"
+            className="absolute left-0 top-14 hidden w-[220px] -rotate-6 opacity-50 sm:block"
+          />
+          <PhoneFrame
+            src={`/screens/${lang}-coach.webp`}
+            alt={t('features.coachShotAlt')}
+            width={720}
+            height={1500}
+            priority
+            sizes="(min-width: 640px) 270px, 250px"
+            className="relative z-10 w-[250px] rotate-[3deg] sm:ml-auto sm:w-[265px]"
+          />
         </motion.div>
       </div>
     </section>
