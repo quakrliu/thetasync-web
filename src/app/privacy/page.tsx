@@ -17,7 +17,7 @@ function PrivacyContent() {
             {isZh ? '隱私政策' : 'Privacy Policy'}
           </h1>
           <p className="text-white/40 text-sm mb-10">
-            {isZh ? '最後更新：2026 年 3 月' : 'Last updated: March 2026'}
+            {isZh ? '最後更新：2026 年 12 月' : 'Last updated: December 2026'}
           </p>
 
           <div className="space-y-8 text-white/70 leading-relaxed">
@@ -37,12 +37,12 @@ function PrivacyContent() {
             {/* Trademark Disclaimer */}
             <section>
               <h2 className="text-xl font-semibold text-white mb-3">
-                {isZh ? '商標聲明' : 'Trademark Disclaimer'}
+                {isZh ? '無隸屬關係聲明' : 'No Affiliation'}
               </h2>
               <p>
                 {isZh
-                  ? 'ThetaSync（希塔之引）是一款獨立開發的冥想與個人成長工具。本應用程式與 ThetaHealing®、THInK Institute 或任何官方療癒組織無隸屬、認證或背書關係。ThetaHealing® 是 THInK Institute 的註冊商標。應用程式中提及的冥想技巧與信念探索方法僅供個人成長參考之用。'
-                  : 'ThetaSync is an independently developed meditation and personal growth tool. This application is not affiliated with, endorsed by, or certified by ThetaHealing®, THInK Institute, or any official healing organization. ThetaHealing® is a registered trademark of THInK Institute. Meditation techniques and belief exploration methods referenced in the app are provided for personal growth purposes only.'}
+                  ? 'ThetaSync（希塔之引）是一款獨立開發的冥想與個人成長工具。本應用程式與任何療癒體系、培訓機構或官方療癒組織均無隸屬、認證或背書關係。應用程式中提及的冥想技巧與信念探索方法僅供個人成長參考之用。'
+                  : 'ThetaSync is an independently developed meditation and personal growth tool. This application is not affiliated with, endorsed by, or certified by any healing system, training institute, or official healing organization. Meditation techniques and belief exploration methods referenced in the app are provided for personal growth purposes only.'}
               </p>
             </section>
 
