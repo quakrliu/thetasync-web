@@ -1,13 +1,18 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-wenkai), var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+}
+
+/* Same palette as the app: ivory text instead of pure white. */
+@theme {
+  --color-white: #ECE4D6;
 }
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: rgba(255, 215, 0, 0.2) transparent;
+  scrollbar-color: rgba(227, 177, 105, 0.2) transparent;
 }
 
 html {
@@ -15,12 +20,59 @@ html {
 }
 
 body {
-  background: #0B132B;
-  color: #F4F4F9;
-  font-family: var(--font-sans), system-ui, sans-serif;
+  background: #0A1114;
+  color: #ECE4D6;
+  /* The font variables live on <body> (next/font), so name them here directly. */
+  font-family: var(--font-wenkai), var(--font-geist-sans), system-ui, sans-serif;
 }
 
 ::selection {
-  background: rgba(255, 215, 0, 0.3);
+  background: rgba(227, 177, 105, 0.3);
   color: white;
+}
+
+/*
+ * Aurora background, adapted from "Aurora Background" by Manu Arora
+ * (Aceternity UI, https://ui.aceternity.com/components/aurora-background),
+ * MIT License. Recolored to the app's aurora teal and dusk violet.
+ */
+.aurora {
+  --aurora: repeating-linear-gradient(100deg, #6FBFAD 10%, #A898E0 15%, #8FD3C4 20%, #C3B8EE 25%, #6FBFAD 30%);
+  --dark-gradient: repeating-linear-gradient(100deg, #000 0%, #000 7%, transparent 10%, transparent 12%, #000 16%);
+  position: absolute;
+  inset: -10px;
+  pointer-events: none;
+  background-image: var(--dark-gradient), var(--aurora);
+  background-size: 300%, 200%;
+  background-position: 50% 50%, 50% 50%;
+  filter: blur(10px);
+  opacity: 0.4;
+  will-change: transform;
+  mask-image: radial-gradient(ellipse at 50% 0%, black 10%, transparent 70%);
+}
+
+.aurora::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--dark-gradient), var(--aurora);
+  background-size: 200%, 100%;
+  background-attachment: fixed;
+  mix-blend-mode: difference;
+  animation: aurora 60s linear infinite;
+}
+
+@keyframes aurora {
+  from {
+    background-position: 50% 50%, 50% 50%;
+  }
+  to {
+    background-position: 350% 50%, 350% 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora::after {
+    animation: none;
+  }
 }

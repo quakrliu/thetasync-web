@@ -5,12 +5,12 @@ import { motion } from 'framer-motion';
 import { Brain, Orbit, Download, Database, Hand, RotateCcw } from 'lucide-react';
 
 const featureData = [
-  { key: 'digging', icon: Brain, color: '#FFD700' },
-  { key: 'meditation', icon: Orbit, color: '#4ECCA3' },
-  { key: 'download', icon: Download, color: '#FFD700' },
-  { key: 'beliefs', icon: Database, color: '#4ECCA3' },
-  { key: 'muscle', icon: Hand, color: '#FFD700' },
-  { key: 'ritual', icon: RotateCcw, color: '#4ECCA3' },
+  { key: 'digging', icon: Brain, color: '#E3B169' },
+  { key: 'meditation', icon: Orbit, color: '#6FBFAD' },
+  { key: 'download', icon: Download, color: '#E3B169' },
+  { key: 'beliefs', icon: Database, color: '#6FBFAD' },
+  { key: 'muscle', icon: Hand, color: '#E3B169' },
+  { key: 'ritual', icon: RotateCcw, color: '#6FBFAD' },
 ];
 
 export default function Features() {
@@ -25,7 +25,7 @@ export default function Features() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="inline-flex items-center px-4 py-2 rounded-full border border-[#4ECCA3]/30 bg-[#4ECCA3]/10 text-[#4ECCA3] text-sm mb-6"
+            className="inline-flex items-center px-4 py-2 rounded-full border border-[#6FBFAD]/30 bg-[#6FBFAD]/10 text-[#6FBFAD] text-sm mb-6"
           >
             {t('features.badge')}
           </motion.div>
@@ -38,7 +38,7 @@ export default function Features() {
             className="text-3xl sm:text-4xl md:text-5xl font-bold text-white"
           >
             {t('features.title')}{' '}
-            <span className="bg-gradient-to-r from-[#FFD700] to-[#FFA500] bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-[#E3B169] to-[#F0CB8E] bg-clip-text text-transparent">
               {t('features.titleHighlight')}
             </span>
           </motion.h2>

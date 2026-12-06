@@ -9,7 +9,7 @@ const planes = [
   { name: '3rd', color: '#4169E1', label: 'Humans' },
   { name: '4th', color: '#9370DB', label: 'Spirit' },
   { name: '5th', color: '#FF69B4', label: 'Angels' },
-  { name: '6th', color: '#FFD700', label: 'Laws' },
+  { name: '6th', color: '#E3B169', label: 'Laws' },
   { name: '7th', color: '#FFFFFF', label: 'Creator' },
 ];
 
@@ -26,7 +26,7 @@ export default function MeditationPreview() {
   return (
     <section id="meditation" className="relative py-24 sm:py-32 overflow-hidden">
       {/* Background glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full bg-[#FFD700]/3 blur-[150px]" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full bg-[#E3B169]/3 blur-[150px]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
@@ -36,7 +36,7 @@ export default function MeditationPreview() {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="inline-flex items-center px-4 py-2 rounded-full border border-[#FFD700]/30 bg-[#FFD700]/10 text-[#FFD700] text-sm mb-6"
+              className="inline-flex items-center px-4 py-2 rounded-full border border-[#E3B169]/30 bg-[#E3B169]/10 text-[#E3B169] text-sm mb-6"
             >
               {t('meditation.badge')}
             </motion.div>
@@ -49,7 +49,7 @@ export default function MeditationPreview() {
               className="text-3xl sm:text-4xl md:text-5xl font-bold text-white"
             >
               {t('meditation.title')}{' '}
-              <span className="bg-gradient-to-r from-[#FFD700] to-[#FFA500] bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-[#E3B169] to-[#F0CB8E] bg-clip-text text-transparent">
                 {t('meditation.titleHighlight')}
               </span>
             </motion.h2>
@@ -142,9 +142,9 @@ export default function MeditationPreview() {
                 className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 rounded-full bg-white/90"
                 animate={{
                   boxShadow: [
-                    '0 0 20px rgba(255,255,255,0.3), 0 0 60px rgba(255,215,0,0.2)',
-                    '0 0 40px rgba(255,255,255,0.5), 0 0 80px rgba(255,215,0,0.4)',
-                    '0 0 20px rgba(255,255,255,0.3), 0 0 60px rgba(255,215,0,0.2)',
+                    '0 0 20px rgba(236,228,214,0.3), 0 0 60px rgba(227,177,105,0.2)',
+                    '0 0 40px rgba(236,228,214,0.5), 0 0 80px rgba(227,177,105,0.4)',
+                    '0 0 20px rgba(236,228,214,0.3), 0 0 60px rgba(227,177,105,0.2)',
                   ],
                   scale: [1, 1.1, 1],
                 }}
@@ -153,7 +153,7 @@ export default function MeditationPreview() {
 
               {/* Rising energy particle */}
               <motion.div
-                className="absolute left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-[#FFD700]"
+                className="absolute left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-[#E3B169]"
                 animate={{
                   bottom: ['0%', '50%'],
                   opacity: [0, 1, 0],

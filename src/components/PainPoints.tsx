@@ -2,15 +2,15 @@
 
 import { useI18n } from '@/i18n/context';
 import { motion } from 'framer-motion';
-import { UserX, CalendarOff, BookOpen, BarChart3, DollarSign, Languages, ArrowRight, CheckCircle } from 'lucide-react';
+import { UserX, CalendarOff, BookOpen, BookMarked, DollarSign, Languages, ArrowRight, CheckCircle } from 'lucide-react';
 
 const painData = [
-  { key: '1', icon: UserX, color: '#FF6B6B' },
-  { key: '2', icon: CalendarOff, color: '#FF6B6B' },
-  { key: '3', icon: BookOpen, color: '#FF6B6B' },
-  { key: '4', icon: BarChart3, color: '#FF6B6B' },
-  { key: '5', icon: DollarSign, color: '#FF6B6B' },
-  { key: '6', icon: Languages, color: '#FF6B6B' },
+  { key: '1', icon: UserX, color: '#E0806F' },
+  { key: '2', icon: CalendarOff, color: '#E0806F' },
+  { key: '3', icon: BookOpen, color: '#E0806F' },
+  { key: '4', icon: BookMarked, color: '#E0806F' },
+  { key: '5', icon: DollarSign, color: '#E0806F' },
+  { key: '6', icon: Languages, color: '#E0806F' },
 ];
 
 export default function PainPoints() {
@@ -25,7 +25,7 @@ export default function PainPoints() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="inline-flex items-center px-4 py-2 rounded-full border border-[#FF6B6B]/30 bg-[#FF6B6B]/10 text-[#FF6B6B] text-sm mb-6"
+            className="inline-flex items-center px-4 py-2 rounded-full border border-[#E0806F]/30 bg-[#E0806F]/10 text-[#E0806F] text-sm mb-6"
           >
             {t('pain.badge' as any)}
           </motion.div>
@@ -38,7 +38,7 @@ export default function PainPoints() {
             className="text-3xl sm:text-4xl md:text-5xl font-bold text-white"
           >
             {t('pain.title' as any)}{' '}
-            <span className="bg-gradient-to-r from-[#FF6B6B] to-[#FF8E8E] bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-[#E0806F] to-[#EBA393] bg-clip-text text-transparent">
               {t('pain.titleHighlight' as any)}
             </span>
           </motion.h2>
@@ -69,8 +69,8 @@ export default function PainPoints() {
               >
                 {/* Top: problem */}
                 <div className="flex items-start gap-3 mb-3">
-                  <div className="w-10 h-10 rounded-xl bg-[#FF6B6B]/15 flex items-center justify-center shrink-0">
-                    <Icon className="w-5 h-5 text-[#FF6B6B]" />
+                  <div className="w-10 h-10 rounded-xl bg-[#E0806F]/15 flex items-center justify-center shrink-0">
+                    <Icon className="w-5 h-5 text-[#E0806F]" />
                   </div>
                   <h3 className="text-white font-semibold text-lg leading-snug pt-1.5">
                     {t(`pain.${pain.key}.problem` as any)}
@@ -87,8 +87,8 @@ export default function PainPoints() {
 
                 {/* Solution */}
                 <div className="flex items-start gap-2 pl-[52px]">
-                  <CheckCircle className="w-4 h-4 text-[#4ECCA3] shrink-0 mt-0.5" />
-                  <p className="text-[#4ECCA3] text-sm font-medium leading-snug">
+                  <CheckCircle className="w-4 h-4 text-[#6FBFAD] shrink-0 mt-0.5" />
+                  <p className="text-[#6FBFAD] text-sm font-medium leading-snug">
                     {t(`pain.${pain.key}.solution` as any)}
                   </p>
                 </div>
@@ -106,7 +106,7 @@ export default function PainPoints() {
         >
           <a
             href="#features"
-            className="flex items-center gap-2 text-[#FFD700] hover:text-[#FFA500] transition-colors group"
+            className="flex items-center gap-2 text-[#E3B169] hover:text-[#F0CB8E] transition-colors group"
           >
             <span className="text-sm font-medium">
               {t('hero.ctaSecondary')}

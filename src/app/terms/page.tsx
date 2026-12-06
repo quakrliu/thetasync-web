@@ -50,7 +50,7 @@ function TermsContent() {
               <h2 className="text-xl font-semibold text-white mb-3">
                 {isZh ? '醫療免責聲明' : 'Medical Disclaimer'}
               </h2>
-              <div className="p-4 rounded-lg border border-[#FFD700]/20 bg-[#FFD700]/5">
+              <div className="p-4 rounded-lg border border-[#E3B169]/20 bg-[#E3B169]/5">
                 <p className="font-medium text-white/90 mb-2">
                   {isZh ? '重要聲明' : 'Important Notice'}
                 </p>
@@ -247,7 +247,7 @@ function TermsContent() {
               <p className="mt-2">
                 <a
                   href="mailto:support@thetasync.quakr.dev"
-                  className="text-[#FFD700] hover:underline"
+                  className="text-[#E3B169] hover:underline"
                 >
                   support@thetasync.quakr.dev
                 </a>

@@ -3,9 +3,8 @@ export const translations = {
     // Header
     'nav.features': 'Features',
     'nav.meditation': 'Meditation',
-    'nav.testimonials': 'Testimonials',
     'nav.faq': 'FAQ',
-    'nav.download': 'Get Early Access',
+    'nav.download': 'Notify Me',
 
     // Hero
     'hero.badge': 'AI-Powered Belief Transformation',
@@ -13,9 +12,9 @@ export const translations = {
     'hero.titleHighlight': 'Transform Your Life',
     'hero.subtitle':
       'ThetaSync guides you through deep belief transformation — from AI-powered belief exploration to Source meditation — all in one beautiful app.',
-    'hero.cta': 'Join the Waitlist',
+    'hero.cta': 'Notify Me at Launch',
     'hero.ctaSecondary': 'Learn More',
-    'hero.comingSoon': 'Coming soon to iOS & Android',
+    'hero.comingSoon': 'Coming soon to the App Store for iPhone',
 
     // Pain Points
     'pain.badge': 'Sound Familiar?',
@@ -39,15 +38,16 @@ export const translations = {
       'The meditation ascension sequence, ritual wording, and awareness layer framework are hard to remember — especially for beginners.',
     'pain.3.solution': 'Guided voice meditation & automated ritual scripts',
 
-    'pain.4.problem': 'No way to track progress',
+    'pain.4.problem': 'Insights slip away',
     'pain.4.detail':
-      'After months of practice, you can\'t see how far you\'ve come. Which beliefs have you cleared? How many sessions? What patterns emerged?',
-    'pain.4.solution': 'Belief database & detailed stats across all layers',
+      'A belief you uncovered last month, the words that came up in meditation — without a place to keep them, they fade.',
+    'pain.4.solution': 'A private belief journal on your phone to revisit anytime',
 
     'pain.5.problem': 'Sessions are expensive',
     'pain.5.detail':
       'Working with a certified practitioner costs $150–300+ per session. Deep transformation requires many sessions over months.',
-    'pain.5.solution': 'Unlimited AI-guided sessions, anytime, anywhere',
+    'pain.5.solution':
+      'Try the AI coach 3 times free, then practice every day with a subscription',
 
     'pain.6.problem': 'Language barriers',
     'pain.6.detail':
@@ -63,7 +63,7 @@ export const translations = {
 
     'features.digging.title': 'AI Belief Coach',
     'features.digging.desc':
-      'Have a real-time voice conversation with an AI trained in deep belief exploration techniques. Uncover root beliefs across all four layers of awareness — Conscious, Inherited, Collective, and Essence.',
+      'Have a real-time voice conversation with an AI coach guided by deep belief exploration techniques. Uncover root beliefs across all four layers of awareness — Conscious, Inherited, Collective, and Essence.',
 
     'features.meditation.title': 'Source Meditation',
     'features.meditation.desc':
@@ -75,11 +75,11 @@ export const translations = {
 
     'features.beliefs.title': 'Belief Database',
     'features.beliefs.desc':
-      'Track every belief you\'ve cleared and replaced. See your transformation journey at a glance with detailed statistics across all four awareness layers.',
+      'Keep every belief you\'ve released and replaced in one private place on your phone, sorted by the four layers of awareness.',
 
     'features.muscle.title': 'Muscle Testing',
     'features.muscle.desc':
-      'Built-in muscle testing guide with calibration support. Test your subconscious beliefs and track results over time to measure your progress.',
+      'A simple body sway test: hold a statement in mind and notice whether your body leans forward or back. A self-awareness practice, not a scientific measurement.',
 
     'features.ritual.title': 'Release & Transform',
     'features.ritual.desc':
@@ -96,26 +96,6 @@ export const translations = {
     'meditation.step3': 'Ascending Through Layers of Light',
     'meditation.step4': 'Resting in the Light of Source',
 
-    // Testimonials
-    'testimonials.badge': 'User Stories',
-    'testimonials.title': 'Transformation Journeys',
-    'testimonials.subtitle': 'Hear from practitioners who have transformed their lives with ThetaSync.',
-
-    'testimonials.1.text':
-      'The AI belief coach helped me uncover a root belief I\'d been carrying since childhood. The guided process to release and transform it was incredibly powerful.',
-    'testimonials.1.author': 'Sarah M.',
-    'testimonials.1.role': 'Belief Work Practitioner',
-
-    'testimonials.2.text':
-      'I love the daily affirmations. Starting each morning with a new affirmation from Source has completely shifted my energy. The streak tracker keeps me consistent.',
-    'testimonials.2.author': 'David L.',
-    'testimonials.2.role': 'Daily Practitioner',
-
-    'testimonials.3.text':
-      'The Source meditation guide is beautifully crafted. As someone new to belief work, this app made the ascension process so much easier to follow.',
-    'testimonials.3.author': 'Emily K.',
-    'testimonials.3.role': 'Beginner Practitioner',
-
     // FAQ
     'faq.badge': 'Common Questions',
     'faq.title': 'Frequently Asked',
@@ -131,24 +111,30 @@ export const translations = {
 
     'faq.3.q': 'How does the AI Belief Coach work?',
     'faq.3.a':
-      'The AI coach uses advanced language models trained in deep belief exploration techniques. You can speak naturally, and it will guide you through the exploration process to uncover root beliefs — asking the right questions to help you go deeper.',
+      'The AI coach runs on Google\'s Gemini model, guided by our own instructions for deep belief exploration. Speak naturally and it asks one question at a time to help you find the belief underneath. It is an AI, not a person or a certified practitioner.',
 
     'faq.4.q': 'Is my data private?',
     'faq.4.a':
-      'Absolutely. All your beliefs, session history, and personal data are stored locally on your device. We do not collect or upload any personal information. You can also export/import backups for safekeeping.',
+      'Your beliefs, practice and conversation history stay on your phone. AI features only start after you agree: what you say is sent through our server to Google Gemini to create a reply, and we don\'t keep it. Speech-to-text uses your phone\'s built-in service. We count daily AI use with a random ID and delete the counts after 7 days. You can turn AI off in Settings. See the Privacy Policy for details.',
 
     'faq.5.q': 'When will the app be available?',
     'faq.5.a':
-      'ThetaSync is currently in development and will be available on both iOS and Android soon. Join the waitlist to be notified when we launch and get early access.',
+      'We\'re getting ready to launch on the App Store for iPhone. Leave your email below and we\'ll let you know when it\'s live. For now there is no Android version.',
+
+    'faq.6.q': 'Is it free?',
+    'faq.6.a':
+      'The app is free to download. You can try the AI coach and guided meditation 3 times each for free, and daily affirmations, timer meditation and your belief journal stay free. A subscription (monthly or yearly) gives you AI conversations every day and all guided meditations; the yearly plan starts with a free week. Prices for your region are shown in the App Store, and you can cancel anytime.',
 
     // CTA
     'cta.title': 'Begin Your',
     'cta.titleHighlight': 'Inner Journey',
     'cta.subtitle':
-      'Join thousands of practitioners transforming their beliefs and connecting with Source. Be the first to experience ThetaSync.',
-    'cta.button': 'Join the Waitlist',
+      'Leave your email and we\'ll let you know as soon as ThetaSync is on the App Store.',
+    'cta.button': 'Notify Me',
     'cta.email': 'Enter your email',
     'cta.privacy': 'We respect your privacy. Unsubscribe anytime.',
+    'cta.success': 'Thank you! We\'ll email you when ThetaSync is on the App Store.',
+    'cta.error': 'We couldn\'t send that right now. Please check your connection and try again.',
 
     // Footer
     'footer.tagline': 'Made with love & intention',
@@ -160,7 +146,7 @@ export const translations = {
     'footer.terms': 'Terms of Service',
     'footer.support': 'Support',
     'footer.supportEmail': 'thetasync@quakr.dev',
-    'footer.copyright': '© 2025 ThetaSync. All rights reserved.',
+    'footer.copyright': '© 2026 ThetaSync. All rights reserved.',
     'footer.disclaimer':
       'Disclaimer: ThetaSync is a meditation and personal growth tool. It does not provide medical, psychological, or therapeutic advice and is not a substitute for professional healthcare. If you are experiencing emotional distress, please seek help from a qualified professional.',
   },
@@ -169,9 +155,8 @@ export const translations = {
     // Header
     'nav.features': '功能特色',
     'nav.meditation': '冥想引導',
-    'nav.testimonials': '使用見證',
     'nav.faq': '常見問題',
-    'nav.download': '搶先體驗',
+    'nav.download': '上架通知我',
 
     // Hero
     'hero.badge': 'AI 驅動的信念轉化',
@@ -179,9 +164,9 @@ export const translations = {
     'hero.titleHighlight': '轉化你的人生',
     'hero.subtitle':
       '希塔之引引導你進行深層的信念轉化——從 AI 信念探索到源頭冥想——全部整合在一個精美的 App 中。',
-    'hero.cta': '加入等候名單',
+    'hero.cta': '上架時通知我',
     'hero.ctaSecondary': '了解更多',
-    'hero.comingSoon': '即將登陸 iOS 和 Android',
+    'hero.comingSoon': '即將上架 App Store（iPhone）',
 
     // Pain Points
     'pain.badge': '你是否也遇到這些問題？',
@@ -204,15 +189,14 @@ export const translations = {
       '冥想上升的順序、儀式的措辭、四個意識層的架構⋯⋯這些對初學者來說特別難以記住和執行。',
     'pain.3.solution': '語音引導冥想 & 自動化儀式腳本',
 
-    'pain.4.problem': '看不到進步',
-    'pain.4.detail':
-      '練習了幾個月，卻看不到自己走了多遠。清除了哪些信念？做了幾次對話？出現了什麼模式？',
-    'pain.4.solution': '信念資料庫 & 跨意識層的詳細統計數據',
+    'pain.4.problem': '領悟容易散落',
+    'pain.4.detail': '上個月挖到的信念、冥想時浮現的話語，沒有地方好好收著，很快就淡忘了。',
+    'pain.4.solution': '信念資料庫收在你的手機裡，隨時回顧',
 
     'pain.5.problem': '對話費用昂貴',
     'pain.5.detail':
       '找合格練習者做一次對話，費用往往在 $150–300 美元以上。深度的信念轉化需要持續多次對話。',
-    'pain.5.solution': '無限次 AI 引導對話，隨時隨地',
+    'pain.5.solution': 'AI 教練可免費體驗 3 次，訂閱後每天都能練習',
 
     'pain.6.problem': '語言障礙',
     'pain.6.detail':
@@ -226,8 +210,7 @@ export const translations = {
     'features.subtitle': '一套完整的信念轉化工具，支持你的每日練習和靈性成長。',
 
     'features.digging.title': 'AI 信念教練',
-    'features.digging.desc':
-      '與經過深層信念探索技術訓練的 AI 進行即時語音對話。揭開四個意識層——意識層、傳承層、集體層、本質層——的根源信念。',
+    'features.digging.desc': '與依照深層信念探索方法引導你的 AI 教練即時語音對話。揭開四個意識層——意識層、傳承層、集體層、本質層——的根源信念。',
 
     'features.meditation.title': '源頭冥想',
     'features.meditation.desc':
@@ -238,12 +221,10 @@ export const translations = {
       '接收來自源頭的每日個人化肯定語。將新的內在確信接受並擁抱到你存在的每一個細胞、每一個意識層。',
 
     'features.beliefs.title': '信念資料庫',
-    'features.beliefs.desc':
-      '追蹤你已清除和置換的每一個信念。透過四個意識層的詳細統計，一覽你的轉化旅程。',
+    'features.beliefs.desc': '把你釋放並置換過的每一個信念收在手機裡，依四個意識層分類，隨時回顧。',
 
     'features.muscle.title': '肌肉測試',
-    'features.muscle.desc':
-      '內建肌肉測試指南，附校準支援。測試你的潛意識信念，隨時間追蹤結果，衡量你的進步。',
+    'features.muscle.desc': '簡單的身體擺動測試：心中默念一句信念，感受身體自然向前或向後傾。這是自我覺察的練習，不是科學測量。',
 
     'features.ritual.title': '釋放與重塑',
     'features.ritual.desc':
@@ -260,26 +241,6 @@ export const translations = {
     'meditation.step3': '穿越光的層次上升',
     'meditation.step4': '安住源頭之光',
 
-    // Testimonials
-    'testimonials.badge': '使用者故事',
-    'testimonials.title': '轉化旅程',
-    'testimonials.subtitle': '聽聽透過希塔之引轉化生命的練習者們怎麼說。',
-
-    'testimonials.1.text':
-      'AI 信念教練幫助我發現了一個從童年就一直攜帶的根源信念。引導我進行釋放和重塑的過程，感受非常強大。',
-    'testimonials.1.author': 'Sarah M.',
-    'testimonials.1.role': '信念轉化練習者',
-
-    'testimonials.2.text':
-      '我非常喜歡每日肯定語。每天早上以源頭的新肯定語開始，完全轉變了我的能量。連續紀錄讓我保持一致。',
-    'testimonials.2.author': 'David L.',
-    'testimonials.2.role': '每日練習者',
-
-    'testimonials.3.text':
-      '源頭冥想引導做得非常精美。作為信念工作的初學者，這個 App 讓上升的過程變得容易許多。',
-    'testimonials.3.author': 'Emily K.',
-    'testimonials.3.role': '初學練習者',
-
     // FAQ
     'faq.badge': '常見問題',
     'faq.title': '常見',
@@ -295,24 +256,28 @@ export const translations = {
 
     'faq.3.q': 'AI 信念教練如何運作？',
     'faq.3.a':
-      'AI 教練使用先進的語言模型，經過深層信念探索技術的訓練。你可以自然地說話，它會引導你進行探索過程，揭開根源信念——提出正確的問題，幫助你深入探索。',
+      'AI 教練使用 Google 的 Gemini 模型，依照我們撰寫的深層信念探索引導來提問。你只要自然地說話，它會一次問一個問題，陪你找到底下的信念。它是 AI，不是真人，也不是認證的療癒師。',
 
     'faq.4.q': '我的資料安全嗎？',
     'faq.4.a':
-      '絕對安全。你的所有信念、對話紀錄和個人資料都儲存在你的裝置上。我們不會收集或上傳任何個人資訊。你也可以匯出/匯入備份以保安全。',
+      '你的信念、練習與對話紀錄都存在你的手機上。AI 功能要經過你同意才會啟用：你說的話會經由我們的伺服器傳給 Google Gemini 產生回覆，我們不會保存內容。語音轉文字使用手機內建的服務。我們只用一組隨機 ID 計算每日 AI 用量，7 天後刪除。你也可以在設定中關閉 AI。詳見隱私政策。',
 
     'faq.5.q': 'App 什麼時候上架？',
-    'faq.5.a':
-      '希塔之引目前正在開發中，將很快在 iOS 和 Android 上架。加入等候名單，我們上架時第一時間通知你，並獲得搶先體驗。',
+    'faq.5.a': '我們正在準備上架 App Store（iPhone）。在下方留下 Email，上架時會通知你。目前只有 iPhone 版。',
+
+    'faq.6.q': '需要付費嗎？',
+    'faq.6.a':
+      'App 免費下載。AI 教練對話和引導冥想各可免費體驗 3 次；每日肯定語、計時冥想和信念資料庫都可以免費使用。訂閱（月訂或年訂）後，每天都能進行 AI 對話，並使用所有引導冥想；年訂前 7 天免費。實際價格以 App Store 上你所在地區的顯示為準，可隨時取消。',
 
     // CTA
     'cta.title': '開始你的',
     'cta.titleHighlight': '內在旅程',
-    'cta.subtitle':
-      '加入眾多正在轉化信念、連結源頭的練習者行列。搶先體驗希塔之引。',
-    'cta.button': '加入等候名單',
+    'cta.subtitle': '留下 Email，希塔之引上架 App Store 時第一時間通知你。',
+    'cta.button': '通知我',
     'cta.email': '輸入你的 Email',
     'cta.privacy': '我們尊重你的隱私，隨時可以取消訂閱。',
+    'cta.success': '謝謝你！上架 App Store 時會寄信通知你。',
+    'cta.error': '暫時無法送出，請確認網路連線後再試一次。',
 
     // Footer
     'footer.tagline': '以愛與意念打造',
@@ -323,7 +288,7 @@ export const translations = {
     'footer.terms': '服務條款',
     'footer.support': '客服支援',
     'footer.supportEmail': 'thetasync@quakr.dev',
-    'footer.copyright': '© 2025 希塔之引。保留所有權利。',
+    'footer.copyright': '© 2026 希塔之引。保留所有權利。',
     'footer.disclaimer':
       '免責聲明：希塔之引是一款冥想與個人成長工具，不提供醫療、心理或治療建議，亦不能替代專業醫療服務。如有情緒困擾，請尋求合格專業人士的協助。',
   },
