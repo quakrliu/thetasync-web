@@ -1,6 +1,14 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, LXGW_WenKai_TC } from "next/font/google";
 import "./globals.css";
+
+// Same typeface as the app. Google serves the Chinese glyphs in
+// unicode-range slices, so a page only downloads the characters it uses.
+const wenKai = LXGW_WenKai_TC({
+  variable: "--font-wenkai",
+  weight: ["400", "700"],
+  subsets: ["latin"],
+});
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -49,7 +57,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${wenKai.variable} ${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         {children}
       </body>

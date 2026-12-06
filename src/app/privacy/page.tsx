@@ -206,7 +206,7 @@ function PrivacyContent() {
               <p className="mt-2">
                 <a
                   href="mailto:support@thetasync.quakr.dev"
-                  className="text-[#FFD700] hover:underline"
+                  className="text-[#E3B169] hover:underline"
                 >
                   support@thetasync.quakr.dev
                 </a>

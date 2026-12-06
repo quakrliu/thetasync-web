@@ -5,7 +5,7 @@ import { useI18n } from '@/i18n/context';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 
-const faqKeys = ['1', '2', '3', '4', '5'] as const;
+const faqKeys = ['1', '2', '3', '4', '5', '6'] as const;
 
 export default function FAQ() {
   const { t } = useI18n();
@@ -20,7 +20,7 @@ export default function FAQ() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="inline-flex items-center px-4 py-2 rounded-full border border-[#FFD700]/30 bg-[#FFD700]/10 text-[#FFD700] text-sm mb-6"
+            className="inline-flex items-center px-4 py-2 rounded-full border border-[#E3B169]/30 bg-[#E3B169]/10 text-[#E3B169] text-sm mb-6"
           >
             {t('faq.badge')}
           </motion.div>
@@ -33,7 +33,7 @@ export default function FAQ() {
             className="text-3xl sm:text-4xl md:text-5xl font-bold text-white"
           >
             {t('faq.title')}{' '}
-            <span className="bg-gradient-to-r from-[#FFD700] to-[#FFA500] bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-[#E3B169] to-[#F0CB8E] bg-clip-text text-transparent">
               {t('faq.titleHighlight')}
             </span>
           </motion.h2>

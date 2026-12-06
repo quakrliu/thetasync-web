@@ -35,17 +35,17 @@ export default function Footer() {
             <h4 className="text-white font-semibold mb-4">{t('footer.product')}</h4>
             <ul className="space-y-2">
               <li>
-                <a href="#features" className="text-white/40 hover:text-[#FFD700] text-sm transition-colors">
+                <a href="#features" className="text-white/40 hover:text-[#E3B169] text-sm transition-colors">
                   {t('nav.features')}
                 </a>
               </li>
               <li>
-                <a href="#meditation" className="text-white/40 hover:text-[#FFD700] text-sm transition-colors">
+                <a href="#meditation" className="text-white/40 hover:text-[#E3B169] text-sm transition-colors">
                   {t('nav.meditation')}
                 </a>
               </li>
               <li>
-                <a href="#faq" className="text-white/40 hover:text-[#FFD700] text-sm transition-colors">
+                <a href="#faq" className="text-white/40 hover:text-[#E3B169] text-sm transition-colors">
                   {t('nav.faq')}
                 </a>
               </li>
@@ -57,17 +57,17 @@ export default function Footer() {
             <h4 className="text-white font-semibold mb-4">{t('footer.legal')}</h4>
             <ul className="space-y-2">
               <li>
-                <a href="/privacy" className="text-white/40 hover:text-[#FFD700] text-sm transition-colors">
+                <a href="/privacy" className="text-white/40 hover:text-[#E3B169] text-sm transition-colors">
                   {t('footer.privacy')}
                 </a>
               </li>
               <li>
-                <a href="/terms" className="text-white/40 hover:text-[#FFD700] text-sm transition-colors">
+                <a href="/terms" className="text-white/40 hover:text-[#E3B169] text-sm transition-colors">
                   {t('footer.terms')}
                 </a>
               </li>
               <li>
-                <a href={`mailto:${t('footer.supportEmail' as any)}`} className="text-white/40 hover:text-[#FFD700] text-sm transition-colors inline-flex items-center gap-1.5">
+                <a href={`mailto:${t('footer.supportEmail' as any)}`} className="text-white/40 hover:text-[#E3B169] text-sm transition-colors inline-flex items-center gap-1.5">
                   <Mail className="w-3.5 h-3.5" />
                   {t('footer.support' as any)}
                 </a>
@@ -87,7 +87,7 @@ export default function Footer() {
         <div className="mt-6 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-white/30 text-sm">{t('footer.copyright')}</p>
           <p className="flex items-center gap-1.5 text-white/30 text-sm">
-            {t('footer.tagline')} <Heart className="w-3.5 h-3.5 text-[#FFD700]" />
+            {t('footer.tagline')} <Heart className="w-3.5 h-3.5 text-[#E3B169]" />
           </p>
         </div>
       </div>

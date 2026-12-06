@@ -9,10 +9,10 @@ export default function Hero() {
 
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
-      {/* Background effects */}
-      <div className="absolute inset-0">
-        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-[#FFD700]/5 blur-[120px]" />
-        <div className="absolute bottom-1/4 left-1/4 w-[400px] h-[400px] rounded-full bg-[#4ECCA3]/5 blur-[100px]" />
+      {/* Background effects: aurora above, candlelight glow below */}
+      <div className="absolute inset-0 overflow-hidden">
+        <div className="aurora" />
+        <div className="absolute bottom-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] rounded-full bg-[#E3B169]/5 blur-[120px]" />
       </div>
 
       {/* Stars / particles */}
@@ -44,7 +44,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#FFD700]/30 bg-[#FFD700]/10 text-[#FFD700] text-sm mb-8"
+          className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#E3B169]/30 bg-[#E3B169]/10 text-[#E3B169] text-sm mb-8"
         >
           <Sparkles className="w-4 h-4" />
           {t('hero.badge')}
@@ -59,7 +59,7 @@ export default function Hero() {
         >
           {t('hero.title')}
           <br />
-          <span className="bg-gradient-to-r from-[#FFD700] to-[#FFA500] bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-[#E3B169] to-[#F0CB8E] bg-clip-text text-transparent">
             {t('hero.titleHighlight')}
           </span>
         </motion.h1>
@@ -83,13 +83,13 @@ export default function Hero() {
         >
           <a
             href="#cta"
-            className="px-8 py-3.5 rounded-full bg-gradient-to-r from-[#FFD700] to-[#FFA500] text-[#0B132B] font-semibold text-lg hover:shadow-xl hover:shadow-[#FFD700]/25 transition-all hover:scale-105"
+            className="px-8 py-3.5 rounded-full bg-gradient-to-r from-[#E3B169] to-[#F0CB8E] text-[#1B1409] font-semibold text-lg hover:shadow-xl hover:shadow-[#E3B169]/25 transition-all hover:scale-105"
           >
             {t('hero.cta')}
           </a>
           <a
             href="#features"
-            className="px-8 py-3.5 rounded-full border border-white/20 text-white hover:border-[#FFD700]/50 hover:text-[#FFD700] transition-all"
+            className="px-8 py-3.5 rounded-full border border-white/20 text-white hover:border-[#E3B169]/50 hover:text-[#E3B169] transition-all"
           >
             {t('hero.ctaSecondary')}
           </a>
@@ -112,9 +112,9 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="mt-16 relative"
         >
-          <div className="relative mx-auto w-[280px] h-[560px] rounded-[3rem] border-2 border-white/10 bg-gradient-to-b from-[#1C2541] to-[#0B132B] shadow-2xl shadow-[#FFD700]/10 overflow-hidden">
+          <div className="relative mx-auto w-[280px] h-[560px] rounded-[3rem] border-2 border-white/10 bg-gradient-to-b from-[#121C20] to-[#0A1114] shadow-2xl shadow-[#E3B169]/10 overflow-hidden">
             {/* Screen content mockup */}
-            <div className="absolute inset-4 rounded-[2.2rem] overflow-hidden bg-[#0B132B]">
+            <div className="absolute inset-4 rounded-[2.2rem] overflow-hidden bg-[#0A1114]">
               {/* Status bar */}
               <div className="h-10 flex items-center justify-center">
                 <div className="w-20 h-5 rounded-full bg-black" />
@@ -122,15 +122,15 @@ export default function Hero() {
               {/* App content mock */}
               <div className="p-4 space-y-4">
                 <div className="text-center">
-                  <div className="text-[#FFD700] text-xs font-medium">ThetaSync</div>
+                  <div className="text-[#E3B169] text-xs font-medium">ThetaSync</div>
                   <div className="text-white text-sm font-semibold mt-1">Good Morning</div>
                   <div className="text-white/50 text-[10px] mt-0.5">Daily connection with Creator</div>
                 </div>
 
                 {/* Streak badge */}
                 <div className="flex justify-center">
-                  <div className="px-3 py-1 rounded-full bg-[#FFD700]/15 border border-[#FFD700]/30">
-                    <span className="text-[#FFD700] text-[10px]">🔥 7 Day Streak</span>
+                  <div className="px-3 py-1 rounded-full bg-[#E3B169]/15 border border-[#E3B169]/30">
+                    <span className="text-[#E3B169] text-[10px]">🔥 7 Day Streak</span>
                   </div>
                 </div>
 
@@ -140,30 +140,16 @@ export default function Hero() {
                   <div className="text-white text-[11px] mt-1.5 leading-relaxed">
                     I know what it feels like to live without fear.
                   </div>
-                  <div className="mt-2 py-1.5 rounded-full bg-gradient-to-r from-[#FFD700] to-[#FFA500] text-center">
-                    <span className="text-[#0B132B] text-[10px] font-semibold">Accept & Download</span>
+                  <div className="mt-2 py-1.5 rounded-full bg-gradient-to-r from-[#E3B169] to-[#F0CB8E] text-center">
+                    <span className="text-[#1B1409] text-[10px] font-semibold">Accept & Download</span>
                   </div>
-                </div>
-
-                {/* Stats */}
-                <div className="grid grid-cols-3 gap-2">
-                  {[
-                    { label: 'Streak', value: '7' },
-                    { label: 'Beliefs', value: '23' },
-                    { label: 'Planes', value: '7th' },
-                  ].map((stat) => (
-                    <div key={stat.label} className="rounded-xl bg-white/5 border border-white/10 p-2 text-center">
-                      <div className="text-[#FFD700] text-sm font-bold">{stat.value}</div>
-                      <div className="text-white/40 text-[8px]">{stat.label}</div>
-                    </div>
-                  ))}
                 </div>
               </div>
             </div>
 
             {/* Pulsing orb overlay */}
             <motion.div
-              className="absolute bottom-20 left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-[#FFD700]/20"
+              className="absolute bottom-20 left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-[#E3B169]/20"
               animate={{
                 scale: [1, 1.3, 1],
                 opacity: [0.3, 0.6, 0.3],
