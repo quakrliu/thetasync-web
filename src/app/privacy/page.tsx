@@ -17,7 +17,7 @@ function PrivacyContent() {
             {isZh ? '隱私政策' : 'Privacy Policy'}
           </h1>
           <p className="text-white/40 text-sm mb-10">
-            {isZh ? '最後更新：2026 年 12 月' : 'Last updated: December 2026'}
+            {isZh ? '最後更新：2026 年 12 月 7 日' : 'Last updated: December 7, 2026'}
           </p>
 
           <div className="space-y-8 text-white/70 leading-relaxed">
@@ -60,14 +60,14 @@ function PrivacyContent() {
                 <li>
                   <strong className="text-white/90">{isZh ? '本地儲存的資料' : 'Locally stored data'}</strong>
                   {isZh
-                    ? '：您的信念、練習與對話紀錄、設定和個人偏好全部儲存在您的裝置上，不會保存在我們的伺服器。使用 AI 功能時會送出哪些內容，請見下方「第三方服務」。'
-                    : ': Your beliefs, practice and session history, settings, and personal preferences are all stored on your device and are never kept on our servers. For what is sent when you use AI features, see Third-Party Services below.'}
+                    ? '：您的信念、練習與對話紀錄、設定和個人偏好全部儲存在您的裝置上，不會保存在我們的伺服器。使用教練、語音與分析功能時會送出哪些內容，請見下方「第三方服務」。'
+                    : ': Your beliefs, practice and session history, settings, and personal preferences are all stored on your device and are never kept on our servers. For what is sent when you use the coach, voice and insights, see Third-Party Services below.'}
                 </li>
                 <li>
-                  <strong className="text-white/90">{isZh ? 'AI 使用次數' : 'AI usage counts'}</strong>
+                  <strong className="text-white/90">{isZh ? '對話使用次數' : 'Conversation usage counts'}</strong>
                   {isZh
-                    ? '：第一次使用 AI 功能時，App 會向我們的伺服器取得一組隨機產生的識別碼（不含姓名、Email 或裝置資訊）。伺服器只記錄這組識別碼每天使用 AI 功能的次數，用於每日使用上限與防止濫用。'
-                    : ': The first time you use an AI feature, the app gets a randomly generated identifier from our server (it contains no name, email, or device information). The server records only how many times that identifier uses AI features each day, to apply a daily limit and prevent abuse.'}
+                    ? '：第一次使用教練、語音或分析功能時，App 會向我們的伺服器取得一組隨機產生的識別碼（不含姓名、Email 或裝置資訊）。伺服器只記錄這組識別碼每天使用這些功能的次數，用於每日使用上限與防止濫用。'
+                    : ': The first time you use the coach, voice or insights, the app gets a randomly generated identifier from our server (it contains no name, email, or device information). The server records only how many times that identifier uses these features each day, to apply a daily limit and prevent abuse.'}
                 </li>
                 <li>
                   <strong className="text-white/90">{isZh ? 'IP 位址' : 'IP address'}</strong>
@@ -110,14 +110,14 @@ function PrivacyContent() {
                 <li>
                   <strong className="text-white/90">Cloudflare</strong>
                   {isZh
-                    ? '：我們的 AI 中繼伺服器架設在 Cloudflare Workers 上。您的對話與文字內容只會經由它轉送給 Google，我們不會保存這些內容；伺服器只保存上方所述的使用次數紀錄（超過 7 天自動刪除）。Cloudflare 可能依其政策保留一般的連線紀錄。'
-                    : ': Our AI relay server runs on Cloudflare Workers. Your conversation and text content only pass through it on the way to Google and are not stored by us; the server keeps only the usage counts described above (deleted after 7 days). Cloudflare may keep standard connection logs under its own policy.'}
+                    ? '：我們的中繼伺服器架設在 Cloudflare Workers 上。您的對話與文字內容只會經由它轉送給 Google，我們不會保存這些內容；伺服器只保存上方所述的使用次數紀錄（超過 7 天自動刪除）。Cloudflare 可能依其政策保留一般的連線紀錄。'
+                    : ': Our relay server runs on Cloudflare Workers. Your conversation and text content only pass through it on the way to Google and are not stored by us; the server keeps only the usage counts described above (deleted after 7 days). Cloudflare may keep standard connection logs under its own policy.'}
                 </li>
                 <li>
                   <strong className="text-white/90">Google Gemini API</strong>
                   {isZh
-                    ? '：用於 AI 教練對話、對話總結、每日肯定語、個人化冥想與信念分析。使用這些功能時，您的對話內容，以及產生個人化內容所需的信念與肯定語紀錄，會傳送至 Google 的伺服器處理。在傳送任何內容給 Google 之前，App 會先說明並徵求您的同意；您可以隨時在 App 的「設定」關閉 AI 功能，關閉後不會再傳送內容給 Google。請參閱 Google 的隱私政策了解詳情。'
-                    : ': Powers the AI coach conversation, session summaries, daily affirmations, personalized meditations, and belief insights. When you use these features, your conversation content, and the belief and affirmation records needed to personalize the result, are sent to Google servers for processing. Before anything is sent to Google, the app explains this and asks for your consent; you can turn AI features off at any time in the app\'s Settings, after which nothing more is sent to Google. Please refer to Google\'s Privacy Policy for details.'}
+                    ? '：Google 的 AI 服務，用於教練對話、對話總結、每日肯定語、個人化冥想與信念分析。使用這些功能時，您的對話內容，以及產生個人化內容所需的信念與肯定語紀錄，會傳送至 Google 的伺服器處理。在傳送任何內容給 Google 之前，App 會先說明並徵求您的同意；您可以隨時在 App 的「設定」關閉「教練、語音與分析」，關閉後不會再傳送內容給 Google。請參閱 Google 的隱私政策了解詳情。'
+                    : ': Google\'s AI service. Powers the coach conversation, session summaries, daily affirmations, personalized meditations, and belief insights. When you use these features, your conversation content, and the belief and affirmation records needed to personalize the result, are sent to Google servers for processing. Before anything is sent to Google, the app explains this and asks for your consent; you can turn off "Coach, voice & insights" at any time in the app\'s Settings, after which nothing more is sent to Google. Please refer to Google\'s Privacy Policy for details.'}
                 </li>
                 <li>
                   <strong className="text-white/90">{isZh ? 'Google Gemini 語音合成' : 'Google Gemini speech generation'}</strong>
@@ -164,8 +164,8 @@ function PrivacyContent() {
               </h2>
               <p>
                 {isZh
-                  ? '傳送給 AI 服務的資料都經過加密連線（HTTPS）傳輸。由於您的個人資料儲存在您的裝置上，資料安全主要取決於您裝置的安全性。我們建議您使用裝置密碼鎖定，並定期使用應用程式內的匯出功能備份您的資料。'
-                  : 'Data sent to AI services travels over encrypted connections (HTTPS). Since your personal data is stored on your device, data security is primarily dependent on your device security. We recommend using device passcode protection and regularly backing up your data using the in-app export feature.'}
+                  ? '傳送給 Google Gemini 的資料都經過加密連線（HTTPS）傳輸。由於您的個人資料儲存在您的裝置上，資料安全主要取決於您裝置的安全性。我們建議您使用裝置密碼鎖定，並定期使用應用程式內的匯出功能備份您的資料。'
+                  : 'Data sent to Google Gemini travels over encrypted connections (HTTPS). Since your personal data is stored on your device, data security is primarily dependent on your device security. We recommend using device passcode protection and regularly backing up your data using the in-app export feature.'}
               </p>
             </section>
 

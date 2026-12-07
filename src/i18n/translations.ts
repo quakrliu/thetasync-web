@@ -8,11 +8,11 @@ export const translations = {
     'nav.download': 'Notify Me',
 
     // Hero
-    'hero.badge': 'AI-Powered Belief Transformation',
+    'hero.badge': 'Voice-Guided Belief Transformation',
     'hero.title': 'Transform Your Beliefs,',
     'hero.titleHighlight': 'Transform Your Life',
     'hero.subtitle':
-      'ThetaSync guides you through deep belief transformation — from AI-powered belief exploration to Source meditation — all in one beautiful app.',
+      'ThetaSync guides you through deep belief transformation — from voice conversations with a belief coach to Source meditation — all in one beautiful app.',
     'hero.cta': 'Notify Me at Launch',
     'hero.ctaSecondary': 'Learn More',
     'hero.comingSoon': 'Coming soon to the App Store for iPhone',
@@ -27,7 +27,7 @@ export const translations = {
     'pain.1.problem': 'Exploration requires a partner',
     'pain.1.detail':
       'Traditional belief exploration needs two people. Practicing solo means you hit a wall — no one to ask the right questions when you get stuck.',
-    'pain.1.solution': 'AI Belief Coach available 24/7 — no partner needed',
+    'pain.1.solution': 'A Belief Coach available 24/7 — no partner needed',
 
     'pain.3.problem': 'Complex steps to memorize',
     'pain.3.detail':
@@ -38,7 +38,7 @@ export const translations = {
     'pain.5.detail':
       'Working with a certified practitioner costs $150–300+ per session. Deep transformation requires many sessions over months.',
     'pain.5.solution':
-      'Try the AI coach 3 times free, then practice every day with a subscription',
+      'Try the coach 3 times free, then practice every day with a subscription',
 
     // Flow
     'flow.badge': 'One session',
@@ -69,10 +69,10 @@ export const translations = {
     'features.subtitle':
       'A complete belief transformation toolkit designed to support your daily practice and spiritual growth.',
 
-    'features.digging.title': 'AI Belief Coach',
+    'features.digging.title': 'Belief Coach',
     'features.digging.voice': 'A spoken conversation',
     'features.digging.desc':
-      'Have a real-time voice conversation with an AI coach guided by deep belief exploration techniques. Uncover root beliefs across all four layers of awareness — Conscious, Inherited, Collective, and Essence.',
+      'Have a real-time voice conversation with a coach guided by deep belief exploration techniques. Uncover root beliefs across all four layers of awareness — Conscious, Inherited, Collective, and Essence.',
 
     'features.meditation.title': 'Source Meditation',
     'features.meditation.desc':
@@ -97,7 +97,7 @@ export const translations = {
     'features.bilingual.title': 'Chinese & English voice',
     'features.bilingual.desc':
       'Talk with the coach and hear every meditation in English or Traditional Chinese.',
-    'features.coachShotAlt': 'AI belief coach screen',
+    'features.coachShotAlt': 'Belief coach screen',
     'features.meditationShotAlt': 'Meditation screen with guided, affirmation and free modes',
     'features.affirmationShotAlt': 'Daily affirmation card from the app',
 
@@ -125,15 +125,15 @@ export const translations = {
 
     'faq.2.q': 'Do I need prior experience with belief work?',
     'faq.2.a':
-      'Not at all! ThetaSync is designed for both beginners and experienced practitioners. The guided meditation walks you through every step, and the AI coach adapts to your level of experience.',
+      'Not at all! ThetaSync is designed for both beginners and experienced practitioners. The guided meditation walks you through every step, and the coach adapts to your level of experience.',
 
-    'faq.3.q': 'How does the AI Belief Coach work?',
+    'faq.3.q': 'How does the Belief Coach work?',
     'faq.3.a':
-      'The AI coach runs on Google\'s Gemini model, guided by our own instructions for deep belief exploration. Speak naturally and it asks one question at a time to help you find the belief underneath. It is an AI, not a person or a certified practitioner.',
+      'The coach runs on Google\'s Gemini model, guided by our own instructions for deep belief exploration. Speak naturally and it asks one question at a time to help you find the belief underneath. It is a computer program, not a person or a certified practitioner.',
 
     'faq.4.q': 'Is my data private?',
     'faq.4.a':
-      'Your beliefs, practice and conversation history stay on your phone. AI features only start after you agree: what you say is sent through our server to Google Gemini to create a reply, and we don\'t keep it. Speech-to-text uses your phone\'s built-in service. We count daily AI use with a random ID and delete the counts after 7 days. You can turn AI off in Settings. See the Privacy Policy for details.',
+      'Your beliefs, practice and conversation history stay on your phone. The coach and its voice only start after you agree: what you say is sent through our server to Google Gemini to create a reply, and we don\'t keep it. Speech-to-text uses your phone\'s built-in service. We count daily use with a random ID and delete the counts after 7 days. You can turn this off in Settings. See the Privacy Policy for details.',
 
     'faq.5.q': 'When will the app be available?',
     'faq.5.a':
@@ -141,7 +141,7 @@ export const translations = {
 
     'faq.6.q': 'Is it free?',
     'faq.6.a':
-      'The app is free to download. You can try the AI coach and guided meditation 3 times each for free, and daily affirmations, timer meditation and your belief journal stay free. A subscription (monthly or yearly) gives you AI conversations every day and all guided meditations; the yearly plan starts with a free week. Prices for your region are shown in the App Store, and you can cancel anytime.',
+      'The app is free to download. You can try the coach and guided meditation 3 times each for free, and daily affirmations, timer meditation and your belief journal stay free. A subscription (monthly or yearly) gives you deep conversations every day and all guided meditations; the yearly plan starts with a free week. Prices for your region are shown in the App Store, and you can cancel anytime.',
 
     // CTA
     'cta.title': 'Begin Your',
@@ -157,7 +157,7 @@ export const translations = {
     // Footer
     'footer.tagline': 'Made with love & intention',
     'footer.description':
-      'AI-powered belief transformation companion for daily practice, meditation, and spiritual growth.',
+      'A belief transformation companion for daily practice, meditation, and spiritual growth.',
     'footer.product': 'Product',
     'footer.legal': 'Legal',
     'footer.privacy': 'Privacy Policy',
@@ -178,11 +178,11 @@ export const translations = {
     'nav.download': '上架通知我',
 
     // Hero
-    'hero.badge': 'AI 驅動的信念轉化',
+    'hero.badge': '語音引導的信念轉化',
     'hero.title': '轉化你的信念',
     'hero.titleHighlight': '轉化你的人生',
     'hero.subtitle':
-      '希塔之引引導你進行深層的信念轉化——從 AI 信念探索到源頭冥想——全部整合在一個精美的 App 中。',
+      '希塔之引引導你進行深層的信念轉化——從和信念教練的語音對話到源頭冥想——全部整合在一個精美的 App 中。',
     'hero.cta': '上架時通知我',
     'hero.ctaSecondary': '了解更多',
     'hero.comingSoon': '即將上架 App Store（iPhone）',
@@ -196,7 +196,7 @@ export const translations = {
     'pain.1.problem': '探索需要搭檔',
     'pain.1.detail':
       '傳統的信念探索需要兩個人配合。獨自練習時，沒有人能在你卡住的時候問出關鍵問題，很容易觸碰到瓶頸就停下來。',
-    'pain.1.solution': 'AI 信念教練 24/7 隨時待命，不需要搭檔',
+    'pain.1.solution': '信念教練 24/7 隨時待命，不需要搭檔',
 
     'pain.3.problem': '步驟太多記不住',
     'pain.3.detail':
@@ -206,7 +206,7 @@ export const translations = {
     'pain.5.problem': '對話費用昂貴',
     'pain.5.detail':
       '找合格練習者做一次對話，費用往往在 $150–300 美元以上。深度的信念轉化需要持續多次對話。',
-    'pain.5.solution': 'AI 教練可免費體驗 3 次，訂閱後每天都能練習',
+    'pain.5.solution': '教練對話可免費體驗 3 次，訂閱後每天都能練習',
 
     // Flow
     'flow.badge': '一次練習',
@@ -232,9 +232,9 @@ export const translations = {
     'features.titleHighlight': '所需的一切',
     'features.subtitle': '一套完整的信念轉化工具，支持你的每日練習和靈性成長。',
 
-    'features.digging.title': 'AI 信念教練',
+    'features.digging.title': '信念教練',
     'features.digging.voice': '全程語音對話',
-    'features.digging.desc': '與依照深層信念探索方法引導你的 AI 教練即時語音對話。揭開四個意識層——意識層、傳承層、集體層、本質層——的根源信念。',
+    'features.digging.desc': '與依照深層信念探索方法引導你的教練即時語音對話。揭開四個意識層——意識層、傳承層、集體層、本質層——的根源信念。',
 
     'features.meditation.title': '源頭冥想',
     'features.meditation.desc':
@@ -256,7 +256,7 @@ export const translations = {
 
     'features.bilingual.title': '中英雙語語音',
     'features.bilingual.desc': '可以用中文或英文和教練對話，冥想引導也有兩種語言。',
-    'features.coachShotAlt': 'AI 信念教練畫面',
+    'features.coachShotAlt': '信念教練畫面',
     'features.meditationShotAlt': '冥想畫面：引導冥想、肯定語與自由冥想',
     'features.affirmationShotAlt': 'App 裡的每日肯定語卡片',
 
@@ -284,22 +284,22 @@ export const translations = {
 
     'faq.2.q': '我需要有信念工作的經驗嗎？',
     'faq.2.a':
-      '完全不需要！希塔之引同時為初學者和有經驗的練習者設計。引導冥想會帶你完成每一個步驟，AI 教練也會根據你的經驗程度調整。',
+      '完全不需要！希塔之引同時為初學者和有經驗的練習者設計。引導冥想會帶你完成每一個步驟，教練也會根據你的經驗程度調整。',
 
-    'faq.3.q': 'AI 信念教練如何運作？',
+    'faq.3.q': '信念教練如何運作？',
     'faq.3.a':
-      'AI 教練使用 Google 的 Gemini 模型，依照我們撰寫的深層信念探索引導來提問。你只要自然地說話，它會一次問一個問題，陪你找到底下的信念。它是 AI，不是真人，也不是認證的療癒師。',
+      '教練使用 Google 的 Gemini 模型，依照我們撰寫的深層信念探索引導來提問。你只要自然地說話，它會一次問一個問題，陪你找到底下的信念。它是電腦程式，不是真人，也不是認證的療癒師。',
 
     'faq.4.q': '我的資料安全嗎？',
     'faq.4.a':
-      '你的信念、練習與對話紀錄都存在你的手機上。AI 功能要經過你同意才會啟用：你說的話會經由我們的伺服器傳給 Google Gemini 產生回覆，我們不會保存內容。語音轉文字使用手機內建的服務。我們只用一組隨機 ID 計算每日 AI 用量，7 天後刪除。你也可以在設定中關閉 AI。詳見隱私政策。',
+      '你的信念、練習與對話紀錄都存在你的手機上。教練對話與語音要經過你同意才會啟用：你說的話會經由我們的伺服器傳給 Google Gemini 產生回覆，我們不會保存內容。語音轉文字使用手機內建的服務。我們只用一組隨機 ID 計算每日用量，7 天後刪除。你也可以在設定中關閉這項功能。詳見隱私政策。',
 
     'faq.5.q': 'App 什麼時候上架？',
     'faq.5.a': '我們正在準備上架 App Store（iPhone）。在下方留下 Email，上架時會通知你。目前只有 iPhone 版。',
 
     'faq.6.q': '需要付費嗎？',
     'faq.6.a':
-      'App 免費下載。AI 教練對話和引導冥想各可免費體驗 3 次；每日肯定語、計時冥想和信念資料庫都可以免費使用。訂閱（月訂或年訂）後，每天都能進行 AI 對話，並使用所有引導冥想；年訂前 7 天免費。實際價格以 App Store 上你所在地區的顯示為準，可隨時取消。',
+      'App 免費下載。教練對話和引導冥想各可免費體驗 3 次；每日肯定語、計時冥想和信念資料庫都可以免費使用。訂閱（月訂或年訂）後，每天都能進行多次深層對話，並使用所有引導冥想；年訂前 7 天免費。實際價格以 App Store 上你所在地區的顯示為準，可隨時取消。',
 
     // CTA
     'cta.title': '開始你的',
@@ -313,7 +313,7 @@ export const translations = {
 
     // Footer
     'footer.tagline': '以愛與意念打造',
-    'footer.description': 'AI 驅動的信念轉化夥伴，支持每日練習、冥想與靈性成長。',
+    'footer.description': '信念轉化夥伴，支持每日練習、冥想與靈性成長。',
     'footer.product': '產品',
     'footer.legal': '法律',
     'footer.privacy': '隱私政策',
