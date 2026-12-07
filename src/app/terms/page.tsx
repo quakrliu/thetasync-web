@@ -17,7 +17,7 @@ function TermsContent() {
             {isZh ? '服務條款' : 'Terms of Service'}
           </h1>
           <p className="text-white/40 text-sm mb-10">
-            {isZh ? '最後更新：2026 年 12 月' : 'Last updated: December 2026'}
+            {isZh ? '最後更新：2026 年 12 月 7 日' : 'Last updated: December 7, 2026'}
           </p>
 
           <div className="space-y-8 text-white/70 leading-relaxed">
@@ -40,8 +40,8 @@ function TermsContent() {
               </h2>
               <p>
                 {isZh
-                  ? '希塔之引是一款冥想與個人成長輔助工具，提供以下功能：AI 語音信念探索教練（可用說的或打字）、源頭引導冥想與個人化冥想、每日肯定語與肯定語日誌、信念資料庫（依層級與主題整理）、釋放與重塑引導、肌肉測試自我練習、練習紀錄與回顧、每日練習提醒，以及資料備份與匯入。每日練習提醒預設為關閉，開啟後會在您選擇的時段發送本機通知，可隨時關閉。部分功能需要網路連線。'
-                  : 'ThetaSync is a meditation and personal growth companion app that provides: an AI voice belief exploration coach (speak or type), Source guided meditation and personalized meditations, daily affirmations and an affirmation journal, a belief database organized by level and topic, release & transform guidance, muscle testing self-practice, practice history and reflections, a daily practice reminder, and data backup and import. The daily practice reminder is off by default; once turned on, it sends a local notification at the time of day you choose, and you can turn it off at any time. Some features require an internet connection.'}
+                  ? '希塔之引是一款冥想與個人成長輔助工具，提供以下功能：語音信念探索教練（可用說的或打字）、源頭引導冥想與個人化冥想、每日肯定語與肯定語日誌、信念資料庫（依層級與主題整理）、釋放與重塑引導、肌肉測試自我練習、練習紀錄與回顧、每日練習提醒，以及資料備份與匯入。每日練習提醒預設為關閉，開啟後會在您選擇的時段發送本機通知，可隨時關閉。部分功能需要網路連線。'
+                  : 'ThetaSync is a meditation and personal growth companion app that provides: a voice belief exploration coach (speak or type), Source guided meditation and personalized meditations, daily affirmations and an affirmation journal, a belief database organized by level and topic, release & transform guidance, muscle testing self-practice, practice history and reflections, a daily practice reminder, and data backup and import. The daily practice reminder is off by default; once turned on, it sends a local notification at the time of day you choose, and you can turn it off at any time. Some features require an internet connection.'}
               </p>
             </section>
 
@@ -61,8 +61,8 @@ function TermsContent() {
                 </p>
                 <p className="mt-3">
                   {isZh
-                    ? '本應用程式不是危機處理服務。如果您有傷害自己或他人的念頭，或正處於危險中，請立即撥打 119 或 110；想找人聊聊，可撥 1925 安心專線（24 小時）或 1995 生命線。AI 教練察覺相關訊號時會停止引導並提供求助資訊，但無法保證每次都能辨識。'
-                    : 'The App is not a crisis service. If you are thinking about harming yourself or someone else, or you are in danger, contact your local emergency number right away (in Taiwan, call 119 or 110; to talk to someone, call the 1925 Mental Health Hotline, 24 hours, or Lifeline at 1995). The AI coach stops the exploration and shares where to find help when it notices such signs, but it cannot be guaranteed to recognize them every time.'}
+                    ? '本應用程式不是危機處理服務。如果您有傷害自己或他人的念頭，或正處於危險中，請立即撥打 119 或 110；想找人聊聊，可撥 1925 安心專線（24 小時）或 1995 生命線。教練察覺相關訊號時會停止引導並提供求助資訊，但無法保證每次都能辨識。'
+                    : 'The App is not a crisis service. If you are thinking about harming yourself or someone else, or you are in danger, contact your local emergency number right away (in Taiwan, call 119 or 110; to talk to someone, call the 1925 Mental Health Hotline, 24 hours, or Lifeline at 1995). The coach stops the exploration and shares where to find help when it notices such signs, but it cannot be guaranteed to recognize them every time.'}
                 </p>
               </div>
             </section>
@@ -106,8 +106,8 @@ function TermsContent() {
                 </li>
                 <li>
                   {isZh
-                    ? '了解 AI 教練是輔助工具，不能替代合格的專業人士或醫療專業人士'
-                    : 'Understand that the AI coach is an assistive tool and not a replacement for a qualified practitioner or healthcare professional'}
+                    ? '了解教練是輔助工具，不能替代合格的專業人士或醫療專業人士'
+                    : 'Understand that the coach is an assistive tool and not a replacement for a qualified practitioner or healthcare professional'}
                 </li>
               </ul>
             </section>
@@ -115,12 +115,12 @@ function TermsContent() {
             {/* AI Features */}
             <section>
               <h2 className="text-xl font-semibold text-white mb-3">
-                {isZh ? 'AI 功能' : 'AI Features'}
+                {isZh ? '教練、語音與分析' : 'Coach, Voice & Insights'}
               </h2>
               <p>
                 {isZh
-                  ? '希塔之引的 AI 功能（教練的對話與語音）由 Google Gemini 提供，並經由我們的伺服器轉送。AI 生成的回應僅供參考和引導之用，可能不完全準確；AI 教練只負責陪伴與提問，是否進行練習、如何理解自己的信念，都由您自己決定。我們對 AI 功能所提供的建議或回應不承擔責任。為防止濫用，AI 功能設有每日使用上限。AI 功能需要網路連線，其可用性取決於第三方服務，可能會因服務中斷而暫時無法使用。'
-                  : 'ThetaSync\'s AI features (the coach\'s conversation and voice) are powered by Google Gemini and relayed through our server. AI-generated responses are provided for guidance and informational purposes only and may not always be accurate; the AI coach only accompanies you and asks questions, and whether to practice and how to understand your own beliefs is always your decision. We are not responsible for any advice or responses provided by the AI features. To prevent abuse, AI features have a daily usage limit. AI features need an internet connection, and their availability depends on third-party services, so they may be temporarily unavailable due to service disruptions.'}
+                  ? '希塔之引的教練對話、教練的聲音和信念分析由 Google Gemini 提供，並經由我們的伺服器轉送。教練的回覆由 Google 的 AI 服務自動產生，僅供參考和引導之用，可能不完全準確；教練只負責陪伴與提問，是否進行練習、如何理解自己的信念，都由您自己決定。我們對這些功能所提供的建議或回應不承擔責任。為防止濫用，這些功能設有每日使用上限。這些功能需要網路連線，其可用性取決於第三方服務，可能會因服務中斷而暫時無法使用。'
+                  : 'ThetaSync\'s coach conversation, the coach\'s voice and belief insights are powered by Google Gemini and relayed through our server. The coach\'s replies are generated automatically by Google\'s AI service, are provided for guidance and informational purposes only, and may not always be accurate; the coach only accompanies you and asks questions, and whether to practice and how to understand your own beliefs is always your decision. We are not responsible for any advice or responses provided by these features. To prevent abuse, these features have a daily usage limit. They need an internet connection, and their availability depends on third-party services, so they may be temporarily unavailable due to service disruptions.'}
               </p>
             </section>
 
@@ -174,8 +174,8 @@ function TermsContent() {
               <ul className="list-disc list-inside space-y-2 ml-2">
                 <li>
                   {isZh
-                    ? '免費版可試用部分功能（例如一定次數的 AI 信念探索對話與引導冥想）。實際可用的內容與次數，以及 Premium 包含的內容，以應用程式內顯示為準。'
-                    : 'The free version lets you try some features (such as a limited number of AI belief exploration sessions and guided meditations). What is available, how many times, and what Premium includes are as shown in the App.'}
+                    ? '免費版可試用部分功能（例如一定次數的信念探索對話與引導冥想）。實際可用的內容與次數，以及 Premium 包含的內容，以應用程式內顯示為準。'
+                    : 'The free version lets you try some features (such as a limited number of belief exploration sessions and guided meditations). What is available, how many times, and what Premium includes are as shown in the App.'}
                 </li>
                 <li>
                   {isZh
