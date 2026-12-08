@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import { useI18n } from '@/i18n/context';
+import { APP_STORE_URL } from '@/appStore';
 import { Menu, X, Globe } from 'lucide-react';
 
 export default function Header() {
@@ -60,7 +61,7 @@ export default function Header() {
 
             {/* CTA */}
             <a
-              href="#cta"
+              href={APP_STORE_URL}
               className="hidden sm:inline-flex px-4 py-2 rounded-full bg-[#E3B169] hover:bg-[#ECC386] active:scale-[0.98] text-[#1B1409] text-sm font-semibold hover:shadow-lg hover:shadow-[#E3B169]/25 transition-all"
             >
               {t('nav.download')}
@@ -92,7 +93,7 @@ export default function Header() {
               </a>
             ))}
             <a
-              href="#cta"
+              href={APP_STORE_URL}
               onClick={() => setMobileOpen(false)}
               className="block mt-3 text-center px-4 py-2 rounded-full bg-[#E3B169] hover:bg-[#ECC386] active:scale-[0.98] text-[#1B1409] font-semibold"
             >

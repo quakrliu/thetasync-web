@@ -5,7 +5,7 @@ export const translations = {
     'nav.meditation': 'Meditation',
     'nav.flow': 'How It Works',
     'nav.faq': 'FAQ',
-    'nav.download': 'Notify Me',
+    'nav.download': 'Download',
 
     // Hero
     'hero.badge': 'Voice-Guided Belief Transformation',
@@ -13,9 +13,9 @@ export const translations = {
     'hero.titleHighlight': 'Transform Your Life',
     'hero.subtitle':
       'ThetaSync guides you through deep belief transformation — from voice conversations with a belief coach to Source meditation — all in one beautiful app.',
-    'hero.cta': 'Notify Me at Launch',
+    'hero.cta': 'Download on the App Store',
     'hero.ctaSecondary': 'Learn More',
-    'hero.comingSoon': 'Coming soon to the App Store for iPhone',
+    'hero.comingSoon': 'Now on the App Store for iPhone',
 
     // Pain Points
     'pain.badge': 'Sound Familiar?',
@@ -135,9 +135,9 @@ export const translations = {
     'faq.4.a':
       'Your beliefs, practice and conversation history stay on your phone. The coach and its voice only start after you agree: what you say is sent through our server to Google Gemini to create a reply, and we don\'t keep it. Speech-to-text uses your phone\'s built-in service. We count daily use with a random ID and delete the counts after 7 days. You can turn this off in Settings. See the Privacy Policy for details.',
 
-    'faq.5.q': 'When will the app be available?',
+    'faq.5.q': 'Where can I get the app?',
     'faq.5.a':
-      'We\'re getting ready to launch on the App Store for iPhone. Leave your email below and we\'ll let you know when it\'s live. For now there is no Android version.',
+      'ThetaSync is on the App Store for iPhone. For now there is no Android version.',
 
     'faq.6.q': 'Is it free?',
     'faq.6.a':
@@ -147,12 +147,9 @@ export const translations = {
     'cta.title': 'Begin Your',
     'cta.titleHighlight': 'Inner Journey',
     'cta.subtitle':
-      'Leave your email and we\'ll let you know as soon as ThetaSync is on the App Store.',
-    'cta.button': 'Notify Me',
-    'cta.email': 'Enter your email',
-    'cta.privacy': 'We respect your privacy. Unsubscribe anytime.',
-    'cta.success': 'Thank you! We\'ll email you when ThetaSync is on the App Store.',
-    'cta.error': 'We couldn\'t send that right now. Please check your connection and try again.',
+      'ThetaSync is now on the App Store. Download it and start your first conversation.',
+    'cta.button': 'Download on the App Store',
+    'cta.note': 'Free to download, for iPhone',
 
     // Footer
     'footer.tagline': 'Made with love & intention',
@@ -175,7 +172,7 @@ export const translations = {
     'nav.meditation': '冥想引導',
     'nav.flow': '練習流程',
     'nav.faq': '常見問題',
-    'nav.download': '上架通知我',
+    'nav.download': '下載',
 
     // Hero
     'hero.badge': '語音引導的信念轉化',
@@ -183,9 +180,9 @@ export const translations = {
     'hero.titleHighlight': '轉化你的人生',
     'hero.subtitle':
       '希塔之引引導你進行深層的信念轉化——從和信念教練的語音對話到源頭冥想——全部整合在一個精美的 App 中。',
-    'hero.cta': '上架時通知我',
+    'hero.cta': '在 App Store 下載',
     'hero.ctaSecondary': '了解更多',
-    'hero.comingSoon': '即將上架 App Store（iPhone）',
+    'hero.comingSoon': '已在 App Store 上架（iPhone）',
 
     // Pain Points
     'pain.badge': '你是否也遇到這些問題？',
@@ -294,8 +291,8 @@ export const translations = {
     'faq.4.a':
       '你的信念、練習與對話紀錄都存在你的手機上。教練對話與語音要經過你同意才會啟用：你說的話會經由我們的伺服器傳給 Google Gemini 產生回覆，我們不會保存內容。語音轉文字使用手機內建的服務。我們只用一組隨機 ID 計算每日用量，7 天後刪除。你也可以在設定中關閉這項功能。詳見隱私政策。',
 
-    'faq.5.q': 'App 什麼時候上架？',
-    'faq.5.a': '我們正在準備上架 App Store（iPhone）。在下方留下 Email，上架時會通知你。目前只有 iPhone 版。',
+    'faq.5.q': '在哪裡下載 App？',
+    'faq.5.a': '希塔之引已在 App Store 上架，目前只有 iPhone 版。',
 
     'faq.6.q': '需要付費嗎？',
     'faq.6.a':
@@ -304,12 +301,9 @@ export const translations = {
     // CTA
     'cta.title': '開始你的',
     'cta.titleHighlight': '內在旅程',
-    'cta.subtitle': '留下 Email，希塔之引上架 App Store 時第一時間通知你。',
-    'cta.button': '通知我',
-    'cta.email': '輸入你的 Email',
-    'cta.privacy': '我們尊重你的隱私，隨時可以取消訂閱。',
-    'cta.success': '謝謝你！上架 App Store 時會寄信通知你。',
-    'cta.error': '暫時無法送出，請確認網路連線後再試一次。',
+    'cta.subtitle': '希塔之引已在 App Store 上架，下載後就能開始第一場對話。',
+    'cta.button': '在 App Store 下載',
+    'cta.note': '免費下載，iPhone 版',
 
     // Footer
     'footer.tagline': '以愛與意念打造',

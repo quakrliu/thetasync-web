@@ -1,6 +1,7 @@
 'use client';
 
 import { useI18n } from '@/i18n/context';
+import { APP_STORE_URL } from '@/appStore';
 import { motion } from 'framer-motion';
 import { ArrowRight, Sparkles } from 'lucide-react';
 import PhoneFrame from './PhoneFrame';
@@ -67,7 +68,7 @@ export default function Hero() {
 
           <motion.div {...fadeUp(0.3)} className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
             <a
-              href="#cta"
+              href={APP_STORE_URL}
               className="rounded-full bg-[#E3B169] px-7 py-3.5 text-lg font-semibold text-[#1B1409] transition hover:bg-[#ECC386] hover:shadow-xl hover:shadow-[#E3B169]/20 active:scale-[0.98]"
             >
               {t('hero.cta')}

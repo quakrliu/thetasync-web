@@ -1,41 +1,12 @@
 'use client';
 
-import { useState } from 'react';
 import { useI18n } from '@/i18n/context';
+import { APP_STORE_URL } from '@/appStore';
 import { motion } from 'framer-motion';
-import { Send, CheckCircle, Loader2 } from 'lucide-react';
-
-const GOOGLE_SCRIPT_URL =
-  'https://script.google.com/macros/s/AKfycbw7_B6VVy1LS0lsCjvqz_iRUAqzxs1Yzo77kYJDWFHnRAqU63LypWtm8CAYhqmyJK1_Nw/exec';
+import { ArrowRight } from 'lucide-react';
 
 export default function CTA() {
   const { t } = useI18n();
-  const [email, setEmail] = useState('');
-  const [submitted, setSubmitted] = useState(false);
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState(false);
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!email.trim() || loading) return;
-
-    setLoading(true);
-    setError(false);
-
-    try {
-      await fetch(GOOGLE_SCRIPT_URL, {
-        method: 'POST',
-        mode: 'no-cors',
-        body: new URLSearchParams({ email: email.trim() }),
-      });
-      setSubmitted(true);
-      setEmail('');
-    } catch {
-      setError(true);
-    } finally {
-      setLoading(false);
-    }
-  };
 
   return (
     <section id="cta" className="relative scroll-mt-20 py-24 sm:py-32 overflow-hidden">
@@ -60,44 +31,15 @@ export default function CTA() {
             {t('cta.subtitle')}
           </p>
 
-          {submitted ? (
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={{ opacity: 1, scale: 1 }}
-              className="mt-8 flex items-center justify-center gap-2 text-[#6FBFAD]"
-            >
-              <CheckCircle className="w-5 h-5" />
-              <span className="font-medium">
-                {t('cta.success')}
-              </span>
-            </motion.div>
-          ) : (
-            <form onSubmit={handleSubmit} className="mt-8 flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-3 max-w-md mx-auto">
-              <input
-                type="email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                placeholder={t('cta.email')}
-                required
-                className="w-full sm:flex-1 px-5 py-3 rounded-full bg-white/5 border border-white/10 text-white placeholder:text-white/30 focus:outline-none focus:border-[#E3B169]/50 transition-colors"
-              />
-              <button
-                type="submit"
-                disabled={loading}
-                className="w-full sm:w-auto px-6 py-3 rounded-full bg-[#E3B169] hover:bg-[#ECC386] active:scale-[0.98] text-[#1B1409] font-semibold hover:shadow-lg hover:shadow-[#E3B169]/25 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
-              >
-                {loading ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
-                {t('cta.button')}
-              </button>
-              {error && (
-                <p className="text-[#E0806F] text-sm mt-2 w-full text-center">
-                  {t('cta.error')}
-                </p>
-              )}
-            </form>
-          )}
+          <a
+            href={APP_STORE_URL}
+            className="group mt-8 inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#E3B169] hover:bg-[#ECC386] active:scale-[0.98] text-[#1B1409] text-lg font-semibold hover:shadow-lg hover:shadow-[#E3B169]/25 transition-all"
+          >
+            {t('cta.button')}
+            <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
+          </a>
 
-          <p className="mt-4 text-xs text-white/30">{t('cta.privacy')}</p>
+          <p className="mt-4 text-xs text-white/30">{t('cta.note')}</p>
         </motion.div>
       </div>
     </section>
