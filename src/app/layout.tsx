@@ -21,9 +21,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ThetaSync — Belief Coach & Meditation Companion",
+  title: "ThetaCoach — Belief Coach & Meditation Companion",
   description:
-    "Transform your beliefs, transform your life. ThetaSync guides you through voice-guided belief digging, 7th Plane meditation, and daily belief downloads.",
+    "Transform your beliefs, transform your life. ThetaCoach guides you through voice-guided belief digging, 7th Plane meditation, and daily belief downloads.",
   keywords: [
     "belief transformation",
     "meditation",
@@ -34,16 +34,16 @@ export const metadata: Metadata = {
     "冥想",
   ],
   openGraph: {
-    title: "ThetaSync — Belief Coach & Meditation Companion",
+    title: "ThetaCoach — Belief Coach & Meditation Companion",
     description:
       "Transform your beliefs, transform your life. Voice-guided belief digging, 7th Plane meditation, and daily downloads.",
     type: "website",
-    url: "https://thetasync.quakr.dev",
-    siteName: "ThetaSync",
+    url: "https://thetacoach.quakr.dev",
+    siteName: "ThetaCoach",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ThetaSync — Belief Coach & Meditation Companion",
+    title: "ThetaCoach — Belief Coach & Meditation Companion",
     description:
       "Transform your beliefs, transform your life.",
   },

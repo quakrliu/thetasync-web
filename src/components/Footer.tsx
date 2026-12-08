@@ -16,13 +16,13 @@ export default function Footer() {
             <div className="flex items-center gap-2 mb-4">
               <Image
                 src="/logo.png"
-                alt="ThetaSync Logo"
+                alt="ThetaCoach Logo"
                 width={36}
                 height={36}
                 className="rounded-lg"
               />
               <span className="text-white font-semibold text-lg">
-                {locale === 'zh-TW' ? '希塔之引' : 'ThetaSync'}
+                {locale === 'zh-TW' ? '希塔之引' : 'ThetaCoach'}
               </span>
             </div>
             <p className="text-white/40 text-sm leading-relaxed max-w-xs">

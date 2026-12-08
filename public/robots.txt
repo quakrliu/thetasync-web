@@ -16,4 +16,4 @@ Allow: /
 User-agent: Bytespider
 Disallow: /
 
-Sitemap: https://thetasync.quakr.dev/sitemap.xml
+Sitemap: https://thetacoach.quakr.dev/sitemap.xml
