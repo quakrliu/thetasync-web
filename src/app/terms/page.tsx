@@ -29,7 +29,7 @@ function TermsContent() {
               <p>
                 {isZh
                   ? '使用希塔之引即表示您同意受本服務條款約束。如果您不同意本條款的任何部分，請勿使用本應用程式。'
-                  : 'By using ThetaSync ("the App"), you agree to be bound by these Terms of Service. If you do not agree to any part of these terms, please do not use the App.'}
+                  : 'By using ThetaCoach ("the App"), you agree to be bound by these Terms of Service. If you do not agree to any part of these terms, please do not use the App.'}
               </p>
             </section>
 
@@ -41,7 +41,7 @@ function TermsContent() {
               <p>
                 {isZh
                   ? '希塔之引是一款冥想與個人成長輔助工具，提供以下功能：語音信念探索教練（可用說的或打字）、源頭引導冥想與個人化冥想、每日肯定語與肯定語日誌、信念資料庫（依層級與主題整理）、釋放與重塑引導、肌肉測試自我練習、練習紀錄與回顧、每日練習提醒，以及資料備份與匯入。每日練習提醒預設為關閉，開啟後會在您選擇的時段發送本機通知，可隨時關閉。部分功能需要網路連線。'
-                  : 'ThetaSync is a meditation and personal growth companion app that provides: a voice belief exploration coach (speak or type), Source guided meditation and personalized meditations, daily affirmations and an affirmation journal, a belief database organized by level and topic, release & transform guidance, muscle testing self-practice, practice history and reflections, a daily practice reminder, and data backup and import. The daily practice reminder is off by default; once turned on, it sends a local notification at the time of day you choose, and you can turn it off at any time. Some features require an internet connection.'}
+                  : 'ThetaCoach is a meditation and personal growth companion app that provides: a voice belief exploration coach (speak or type), Source guided meditation and personalized meditations, daily affirmations and an affirmation journal, a belief database organized by level and topic, release & transform guidance, muscle testing self-practice, practice history and reflections, a daily practice reminder, and data backup and import. The daily practice reminder is off by default; once turned on, it sends a local notification at the time of day you choose, and you can turn it off at any time. Some features require an internet connection.'}
               </p>
             </section>
 
@@ -57,7 +57,7 @@ function TermsContent() {
                 <p>
                   {isZh
                     ? '希塔之引是一款冥想與個人成長工具，不提供醫療、心理或治療建議，亦不能替代專業醫療服務。本應用程式不用於診斷、治療、治癒或預防任何疾病或健康狀況。如有健康疑慮，請諮詢合格的醫療專業人士。'
-                    : 'ThetaSync is a meditation and personal growth tool. It does not provide medical, psychological, or therapeutic advice and is not a substitute for professional healthcare. The App is not intended to diagnose, treat, cure, or prevent any disease or health condition. Consult a qualified healthcare professional for any health concerns.'}
+                    : 'ThetaCoach is a meditation and personal growth tool. It does not provide medical, psychological, or therapeutic advice and is not a substitute for professional healthcare. The App is not intended to diagnose, treat, cure, or prevent any disease or health condition. Consult a qualified healthcare professional for any health concerns.'}
                 </p>
                 <p className="mt-3">
                   {isZh
@@ -86,7 +86,7 @@ function TermsContent() {
                 {isZh ? '使用者責任' : 'User Responsibilities'}
               </h2>
               <p className="mb-3">
-                {isZh ? '使用希塔之引時，您同意：' : 'When using ThetaSync, you agree to:'}
+                {isZh ? '使用希塔之引時，您同意：' : 'When using ThetaCoach, you agree to:'}
               </p>
               <ul className="list-disc list-inside space-y-2 ml-2">
                 <li>
@@ -120,7 +120,7 @@ function TermsContent() {
               <p>
                 {isZh
                   ? '希塔之引的教練對話、教練的聲音和信念分析由 Google Gemini 提供，並經由我們的伺服器轉送。教練的回覆由 Google 的 AI 服務自動產生，僅供參考和引導之用，可能不完全準確；教練只負責陪伴與提問，是否進行練習、如何理解自己的信念，都由您自己決定。我們對這些功能所提供的建議或回應不承擔責任。為防止濫用，這些功能設有每日使用上限。這些功能需要網路連線，其可用性取決於第三方服務，可能會因服務中斷而暫時無法使用。'
-                  : 'ThetaSync\'s coach conversation, the coach\'s voice and belief insights are powered by Google Gemini and relayed through our server. The coach\'s replies are generated automatically by Google\'s AI service, are provided for guidance and informational purposes only, and may not always be accurate; the coach only accompanies you and asks questions, and whether to practice and how to understand your own beliefs is always your decision. We are not responsible for any advice or responses provided by these features. To prevent abuse, these features have a daily usage limit. They need an internet connection, and their availability depends on third-party services, so they may be temporarily unavailable due to service disruptions.'}
+                  : 'ThetaCoach\'s coach conversation, the coach\'s voice and belief insights are powered by Google Gemini and relayed through our server. The coach\'s replies are generated automatically by Google\'s AI service, are provided for guidance and informational purposes only, and may not always be accurate; the coach only accompanies you and asks questions, and whether to practice and how to understand your own beliefs is always your decision. We are not responsible for any advice or responses provided by these features. To prevent abuse, these features have a daily usage limit. They need an internet connection, and their availability depends on third-party services, so they may be temporarily unavailable due to service disruptions.'}
               </p>
             </section>
 
@@ -132,7 +132,7 @@ function TermsContent() {
               <p>
                 {isZh
                   ? '希塔之引應用程式的所有內容，包括但不限於文字、圖形、使用者介面、程式碼及音訊，均受智慧財產權法保護。您的個人信念資料和對話記錄屬於您自己。'
-                  : 'All content within the ThetaSync app, including but not limited to text, graphics, user interfaces, code, and audio, is protected by intellectual property laws. Your personal belief data and conversation records belong to you.'}
+                  : 'All content within the ThetaCoach app, including but not limited to text, graphics, user interfaces, code, and audio, is protected by intellectual property laws. Your personal belief data and conversation records belong to you.'}
               </p>
             </section>
 
@@ -144,7 +144,7 @@ function TermsContent() {
               <p>
                 {isZh
                   ? '在法律允許的最大範圍內，希塔之引及其開發者不對因使用或無法使用本應用程式而導致的任何直接、間接、附帶、特殊或衍生性損害承擔責任。本應用程式按「現狀」提供，不提供任何形式的明示或暗示擔保。'
-                  : 'To the maximum extent permitted by law, ThetaSync and its developers shall not be liable for any direct, indirect, incidental, special, or consequential damages arising from the use or inability to use the App. The App is provided "as is" without warranties of any kind, either express or implied.'}
+                  : 'To the maximum extent permitted by law, ThetaCoach and its developers shall not be liable for any direct, indirect, incidental, special, or consequential damages arising from the use or inability to use the App. The App is provided "as is" without warranties of any kind, either express or implied.'}
               </p>
             </section>
 
@@ -169,7 +169,7 @@ function TermsContent() {
               <p className="mb-3">
                 {isZh
                   ? '希塔之引提供免費功能及付費訂閱方案（Premium）。關於訂閱，請注意以下事項：'
-                  : 'ThetaSync offers free features and a paid subscription plan (Premium). Regarding subscriptions, please note:'}
+                  : 'ThetaCoach offers free features and a paid subscription plan (Premium). Regarding subscriptions, please note:'}
               </p>
               <ul className="list-disc list-inside space-y-2 ml-2">
                 <li>
@@ -246,10 +246,10 @@ function TermsContent() {
               </p>
               <p className="mt-2">
                 <a
-                  href="mailto:support@thetasync.quakr.dev"
+                  href="mailto:thetacoach@quakr.dev"
                   className="text-[#E3B169] hover:underline"
                 >
-                  support@thetasync.quakr.dev
+                  thetacoach@quakr.dev
                 </a>
               </p>
             </section>

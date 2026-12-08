@@ -12,7 +12,7 @@ export const translations = {
     'hero.title': 'Transform Your Beliefs,',
     'hero.titleHighlight': 'Transform Your Life',
     'hero.subtitle':
-      'ThetaSync guides you through deep belief transformation — from voice conversations with a belief coach to Source meditation — all in one beautiful app.',
+      'ThetaCoach guides you through deep belief transformation — from voice conversations with a belief coach to Source meditation — all in one beautiful app.',
     'hero.cta': 'Download on the App Store',
     'hero.ctaSecondary': 'Learn More',
     'hero.comingSoon': 'Now on the App Store for iPhone',
@@ -119,13 +119,13 @@ export const translations = {
     'faq.more': 'Still have a question?',
     'faq.contact': 'Email us',
 
-    'faq.1.q': 'What is ThetaSync?',
+    'faq.1.q': 'What is ThetaCoach?',
     'faq.1.a':
-      'ThetaSync is a meditation and belief work app that uses theta brainwave techniques to connect with Source — the highest dimension of pure unconditional love. Through this connection, practitioners can identify and transform limiting beliefs at four layers of awareness: Conscious, Inherited, Collective, and Essence.',
+      'ThetaCoach is a meditation and belief work app that uses theta brainwave techniques to connect with Source — the highest dimension of pure unconditional love. Through this connection, practitioners can identify and transform limiting beliefs at four layers of awareness: Conscious, Inherited, Collective, and Essence.',
 
     'faq.2.q': 'Do I need prior experience with belief work?',
     'faq.2.a':
-      'Not at all! ThetaSync is designed for both beginners and experienced practitioners. The guided meditation walks you through every step, and the coach adapts to your level of experience.',
+      'Not at all! ThetaCoach is designed for both beginners and experienced practitioners. The guided meditation walks you through every step, and the coach adapts to your level of experience.',
 
     'faq.3.q': 'How does the Belief Coach work?',
     'faq.3.a':
@@ -137,7 +137,7 @@ export const translations = {
 
     'faq.5.q': 'Where can I get the app?',
     'faq.5.a':
-      'ThetaSync is on the App Store for iPhone. For now there is no Android version.',
+      'ThetaCoach is on the App Store for iPhone. For now there is no Android version.',
 
     'faq.6.q': 'Is it free?',
     'faq.6.a':
@@ -147,7 +147,7 @@ export const translations = {
     'cta.title': 'Begin Your',
     'cta.titleHighlight': 'Inner Journey',
     'cta.subtitle':
-      'ThetaSync is now on the App Store. Download it and start your first conversation.',
+      'ThetaCoach is now on the App Store. Download it and start your first conversation.',
     'cta.button': 'Download on the App Store',
     'cta.note': 'Free to download, for iPhone',
 
@@ -160,10 +160,10 @@ export const translations = {
     'footer.privacy': 'Privacy Policy',
     'footer.terms': 'Terms of Service',
     'footer.support': 'Support',
-    'footer.supportEmail': 'thetasync@quakr.dev',
-    'footer.copyright': '© 2026 ThetaSync. All rights reserved.',
+    'footer.supportEmail': 'thetacoach@quakr.dev',
+    'footer.copyright': '© 2026 ThetaCoach. All rights reserved.',
     'footer.disclaimer':
-      'Disclaimer: ThetaSync is a meditation and personal growth tool. It does not provide medical, psychological, or therapeutic advice and is not a substitute for professional healthcare. If you are experiencing emotional distress, please seek help from a qualified professional.',
+      'Disclaimer: ThetaCoach is a meditation and personal growth tool. It does not provide medical, psychological, or therapeutic advice and is not a substitute for professional healthcare. If you are experiencing emotional distress, please seek help from a qualified professional.',
   },
 
   'zh-TW': {
@@ -313,7 +313,7 @@ export const translations = {
     'footer.privacy': '隱私政策',
     'footer.terms': '服務條款',
     'footer.support': '客服支援',
-    'footer.supportEmail': 'thetasync@quakr.dev',
+    'footer.supportEmail': 'thetacoach@quakr.dev',
     'footer.copyright': '© 2026 希塔之引。保留所有權利。',
     'footer.disclaimer':
       '免責聲明：希塔之引是一款冥想與個人成長工具，不提供醫療、心理或治療建議，亦不能替代專業醫療服務。如有情緒困擾，請尋求合格專業人士的協助。',
